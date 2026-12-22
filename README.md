@@ -2,6 +2,8 @@
 
 A frozen set of screens for designers. The layouts stay put. Colour, spacing and type live in one file.
 
+**Coding agents:** start with [AGENTS.md](AGENTS.md) for the full workflow from a repository link through token edits and handoff to production codebases.
+
 ## Open the kit
 
 ```sh
