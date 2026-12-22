@@ -1,0 +1,22 @@
+# ARAMIRA.ai
+
+> The AIOps agent that runs in your own infrastructure. ARAMIRA.ai is an AIOps platform: an AI agent that knows your IT infrastructure, investigates incidents and does routine operations work. It runs as a virtual machine inside your network, and your team uses it from a web browser.
+
+Every page is static HTML at its own URL, with no JavaScript needed to read it, published in English (`/en/`). The links below are the English pages.
+Contact ARAMIRA.ai OÜ: support@aramira.ai · Tornimäe tn 5, 10145 Tallinn, EE.
+
+## Pages
+
+- [The AIOps agent for your own infrastructure](https://www.aramira.ai/en/): ARAMIRA.ai is an AIOps platform: an AI agent that knows your IT infrastructure, investigates incidents and does routine operations work. It runs as a virtual machine inside your network, and your team uses it from a web browser.
+- [How it works](https://www.aramira.ai/en/how-it-works/): How ARAMIRA.ai is installed and used: a virtual machine on your hypervisor, a one-time setup in the browser, a description of your infrastructure, and an AI agent your team talks to.
+- [Use cases](https://www.aramira.ai/en/use-cases/): What you can ask ARAMIRA.ai: example investigations from real IT operations, such as finding the devices behind a UniFi IP address conflict.
+- [Pricing](https://www.aramira.ai/en/pricing/): ARAMIRA.ai pricing: start free with 10M tokens, pay as you go, or subscribe to Team or Sovereign. AI models hosted in the EU; your own models always free.
+- [Join the beta](https://www.aramira.ai/en/beta/): Join the ARAMIRA.ai beta: run the AIOps agent on your own infrastructure, with the VM image, an API key for the AI models and direct support from the team that builds it.
+- [Contact](https://www.aramira.ai/en/contact/): How to reach ARAMIRA.ai: support, the beta programme and company details.
+- [Terms of service](https://www.aramira.ai/en/terms/): The ARAMIRA.ai terms of service: the terms that govern the use of ARAMIRA.ai and its customer portal.
+- [Privacy policy](https://www.aramira.ai/en/privacy-policy/): The ARAMIRA.ai privacy policy: how ARAMIRA.ai OÜ processes personal data.
+- [Refund policy](https://www.aramira.ai/en/refund-policy/): The ARAMIRA.ai refund policy: refunds and cancellations for ARAMIRA.ai subscriptions.
+
+## Optional
+
+- [Sitemap](https://www.aramira.ai/sitemap.xml): every page in every language

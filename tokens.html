@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tokens | ARAMIRA.ai design kit</title>
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="kit.css">
+  <link rel="stylesheet" href="kit-chrome.css">
+  <script src="kit-runtime.js" defer></script>
+</head>
+<body>
+  <main class="kit-wrap">
+    <p><a href="index.html">Kit home</a></p>
+    <header class="kit-hero">
+      <span class="kit-kicker">Tokens</span>
+      <h1>Try a variant, then copy it into tokens.css</h1>
+      <p>Edits here stay in this browser and apply to every kit screen. They do not rewrite the file until you copy the CSS.</p>
+    </header>
+
+    <div class="token-layout">
+      <form class="token-form" id="token-form"></form>
+      <section class="token-preview">
+        <h2>Preview</h2>
+        <div class="swatch-row" id="swatches"></div>
+        <div class="type-row">
+          <div>
+            <div style="font-family:var(--font-display);font-weight:var(--heading-weight);font-size:32px;color:var(--ink-strong)">Display heading</div>
+            <div style="font-family:var(--font);color:var(--ink)">Body copy uses the text face, colour and size tokens.</div>
+          </div>
+        </div>
+        <div class="space-row" id="spaces"></div>
+        <div class="preview-card">
+          <strong style="color:var(--ink-strong)">Card on paper</strong>
+          <p>Surface, line, radius and card padding come from the same tokens the screens use.</p>
+          <button class="kit-btn" type="button">Primary action</button>
+        </div>
+      </section>
+    </div>
+  </main>
+  <a class="kit-chip" href="index.html">Kit home</a>
+  <script>
+    const GROUPS = [
+      { title: "Colour", fields: [
+        ["--accent", "Accent", "color"],
+        ["--accent-ink", "Accent ink", "color"],
+        ["--accent-dark", "Accent dark", "color"],
+        ["--page", "Page", "color"],
+        ["--surface", "Surface", "color"],
+        ["--sunken", "Sunken", "color"],
+        ["--ink", "Ink", "color"],
+        ["--ink-strong", "Ink strong", "color"],
+        ["--line", "Line", "color"],
+        ["--signal", "Signal", "color"]
+      ]},
+      { title: "Type", fields: [
+        ["--font", "Body font", "text"],
+        ["--font-display", "Display font", "text"],
+        ["--font-ui", "Product UI font", "text"],
+        ["--heading-weight", "Heading weight", "text"],
+        ["--text-size", "Website text size", "text"],
+        ["--ui-text-size", "Product text size", "text"],
+        ["--docs-text-size", "Docs text size", "text"]
+      ]},
+      { title: "Spacing", fields: [
+        ["--pad-x", "Page gutter", "text"],
+        ["--section-y", "Section rhythm", "text"],
+        ["--header-h", "Website header", "text"],
+        ["--ui-card-pad", "Product card padding", "text"],
+        ["--docs-content-pad", "Docs content pad", "text"],
+        ["--radius-card", "Card radius", "text"],
+        ["--radius-pill", "Pill radius", "text"]
+      ]}
+    ];
+
+    const form = document.getElementById("token-form");
+
+    function current(name) {
+      const stored = window.DesignKit ? DesignKit.read() : {};
+      return stored[name] || getComputedStyle(document.documentElement).getPropertyValue(name).trim();
+    }
+
+    function buildForm() {
+    if (form.dataset.ready) return;
+    form.dataset.ready = "1";
+    GROUPS.forEach(function (group) {
+      const wrap = document.createElement("div");
+      wrap.className = "token-group";
+      wrap.innerHTML = "<h3>" + group.title + "</h3>";
+      group.fields.forEach(function (field) {
+        const row = document.createElement("div");
+        row.className = "token-row";
+        const value = current(field[0]).replace(/&/g, "&amp;").replace(/"/g, "&quot;");
+        row.innerHTML = '<label for="' + field[0] + '">' + field[1] + '</label>' +
+          '<input id="' + field[0] + '" name="' + field[0] + '" type="' + (field[2] === "color" ? "color" : "text") + '" value="' + value + '">';
+        wrap.appendChild(row);
+      });
+      form.appendChild(wrap);
+    });
+
+    const actions = document.createElement("div");
+    actions.className = "token-actions";
+    actions.innerHTML = '<button type="submit">Apply to kit</button>' +
+      '<button type="button" class="secondary" id="copy-css">Copy CSS</button>' +
+      '<button type="button" class="secondary" id="reset">Reset</button>';
+    form.appendChild(actions);
+
+    function collect() {
+      const tokens = {};
+      GROUPS.forEach(function (group) {
+        group.fields.forEach(function (field) {
+          tokens[field[0]] = form.elements[field[0]].value;
+        });
+      });
+      return tokens;
+    }
+
+    function paintPreview() {
+      const swatches = document.getElementById("swatches");
+      swatches.innerHTML = ["--accent", "--accent-ink", "--page", "--surface", "--ink-strong", "--signal"].map(function (name) {
+        return '<div class="swatch"><i style="background:var(' + name + ')"></i>' + name.replace("--", "") + "</div>";
+      }).join("");
+      const spaces = document.getElementById("spaces");
+      spaces.innerHTML = ["--space-2", "--space-3", "--space-4", "--space-5", "--space-6"].map(function (name) {
+        return '<div><div class="space-bar" style="width:var(' + name + ')"></div>' + name.replace("--", "") + "</div>";
+      }).join("");
+    }
+
+    form.addEventListener("submit", function (event) {
+      event.preventDefault();
+      DesignKit.save(collect());
+      paintPreview();
+    });
+    form.addEventListener("input", function () {
+      DesignKit.apply(collect());
+      paintPreview();
+    });
+    document.getElementById("reset").addEventListener("click", function () { DesignKit.clear(); });
+    document.getElementById("copy-css").addEventListener("click", function () {
+      const tokens = collect();
+      const css = ":root {\n" + Object.keys(tokens).map(function (name) {
+        return "  " + name + ": " + tokens[name] + ";";
+      }).join("\n") + "\n}\n";
+      navigator.clipboard.writeText(css);
+    });
+
+      paintPreview();
+    }
+
+    document.addEventListener("DOMContentLoaded", buildForm);
+  </script>
+</body>
+</html>

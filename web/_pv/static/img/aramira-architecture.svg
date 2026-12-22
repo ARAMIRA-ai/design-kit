@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="40 176 1600 1072" width="1600" height="1072" role="img" aria-labelledby="aa-title aa-desc" font-family="Inter, system-ui, -apple-system, 'Segoe UI', sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<title id="aa-title">ARAMIRA.ai: one VM, batteries included</title>
+<desc id="aa-desc">The ARAMIRA.ai virtual machine drawn as a battery of five layers: AI agent, Memory, Workspace, Team platform and Foundation. Your team connects over HTTPS; the agent uses AI models from the EU inference service or your own GPUs, reaches your infrastructure over SSH and web APIs, and receives updates automatically. It runs on VirtualBox, Proxmox VE, Microsoft Azure or any x86-64 hypervisor.</desc>
+<defs><marker id="ah" orient="auto" markerWidth="5" markerHeight="5" refX="2" refY="2" overflow="visible"><path d="M0 0 L4 2 L0 4 Z" fill="#0a6a5e"/></marker></defs>
+<text x="840" y="214" font-size="14" fill="#0a6a5e" text-anchor="middle" font-weight="700" letter-spacing="1.7">THE ARAMIRA.AI VM</text>
+<path d="M770 232h140a10 10 0 0 1 10 10v22H760v-22a10 10 0 0 1 10-10z" fill="#072624"/>
+<path transform="translate(831 237)" d="M11 0L0 13h7l-2 9L18 8h-7z" fill="#14a38f"/>
+<rect x="563" y="267" width="554" height="882" rx="27" fill="#ffffff" stroke="#072624" stroke-width="6"/>
+<rect x="580" y="284" width="520" height="160" rx="14" fill="#0c7466"/>
+<circle cx="626" cy="364" r="26" fill="rgba(255,255,255,0.14)"/>
+<g transform="translate(611.82 349.82) scale(1.1818)" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></g>
+<text x="670" y="345" font-size="22" fill="#ffffff" font-family="Montserrat, Inter, system-ui, sans-serif" font-weight="500">AI agent</text>
+<text x="670" y="366" font-size="14" fill="#d6f0ec" >Talks with your team, and works on its own</text>
+<rect x="670" y="379" width="111" height="26" rx="13" fill="rgba(255,255,255,0.16)"/>
+<text x="726" y="396" font-size="13" fill="#ffffff" text-anchor="middle">Conversations</text>
+<rect x="787" y="379" width="62" height="26" rx="13" fill="rgba(255,255,255,0.16)"/>
+<text x="818" y="396" font-size="13" fill="#ffffff" text-anchor="middle">Skills</text>
+<rect x="855" y="379" width="83" height="26" rx="13" fill="rgba(255,255,255,0.16)"/>
+<text x="896" y="396" font-size="13" fill="#ffffff" text-anchor="middle">Schedules</text>
+<rect x="944" y="379" width="139" height="26" rx="13" fill="rgba(255,255,255,0.16)"/>
+<text x="1014" y="396" font-size="13" fill="#ffffff" text-anchor="middle">Agent personality</text>
+<rect x="580" y="456" width="520" height="160" rx="14" fill="#0a6a5e"/>
+<circle cx="626" cy="536" r="26" fill="rgba(255,255,255,0.14)"/>
+<g transform="translate(611.82 521.82) scale(1.1818)" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/><path d="M9 8h7M9 12h5"/></g>
+<text x="670" y="517" font-size="22" fill="#ffffff" font-family="Montserrat, Inter, system-ui, sans-serif" font-weight="500">Memory</text>
+<text x="670" y="538" font-size="14" fill="#d6f0ec" >Learns your environment and remembers it</text>
+<rect x="670" y="551" width="55" height="26" rx="13" fill="rgba(255,255,255,0.16)"/>
+<text x="698" y="568" font-size="13" fill="#ffffff" text-anchor="middle">Facts</text>
+<rect x="731" y="551" width="69" height="26" rx="13" fill="rgba(255,255,255,0.16)"/>
+<text x="766" y="568" font-size="13" fill="#ffffff" text-anchor="middle">Library</text>
+<rect x="806" y="551" width="76" height="26" rx="13" fill="rgba(255,255,255,0.16)"/>
+<text x="844" y="568" font-size="13" fill="#ffffff" text-anchor="middle">infra.md</text>
+<rect x="888" y="551" width="188" height="26" rx="13" fill="rgba(255,255,255,0.16)"/>
+<text x="982" y="568" font-size="13" fill="#ffffff" text-anchor="middle">Searchable conversations</text>
+<rect x="580" y="628" width="520" height="160" rx="14" fill="#086056"/>
+<circle cx="626" cy="708" r="26" fill="rgba(255,255,255,0.14)"/>
+<g transform="translate(611.82 693.82) scale(1.1818)" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9l3 3-3 3M13 15h4"/></g>
+<text x="670" y="689" font-size="22" fill="#ffffff" font-family="Montserrat, Inter, system-ui, sans-serif" font-weight="500">Workspace</text>
+<text x="670" y="710" font-size="14" fill="#d6f0ec" >Its own Linux sandboxes to do the actual work</text>
+<rect x="670" y="723" width="83" height="26" rx="13" fill="rgba(255,255,255,0.16)"/>
+<text x="712" y="740" font-size="13" fill="#ffffff" text-anchor="middle">Sandboxes</text>
+<rect x="759" y="723" width="62" height="26" rx="13" fill="rgba(255,255,255,0.16)"/>
+<text x="790" y="740" font-size="13" fill="#ffffff" text-anchor="middle">Shares</text>
+<rect x="827" y="723" width="69" height="26" rx="13" fill="rgba(255,255,255,0.16)"/>
+<text x="862" y="740" font-size="13" fill="#ffffff" text-anchor="middle">SSH key</text>
+<rect x="902" y="723" width="181" height="26" rx="13" fill="rgba(255,255,255,0.16)"/>
+<text x="992" y="740" font-size="13" fill="#ffffff" text-anchor="middle">Restricted network mode</text>
+<rect x="580" y="800" width="520" height="160" rx="14" fill="#07554c"/>
+<circle cx="626" cy="880" r="26" fill="rgba(255,255,255,0.14)"/>
+<g transform="translate(611.82 865.82) scale(1.1818)" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M16 4.5a3.5 3.5 0 0 1 0 7M18 14a6 6 0 0 1 3.5 6"/></g>
+<text x="670" y="844" font-size="22" fill="#ffffff" font-family="Montserrat, Inter, system-ui, sans-serif" font-weight="500">Team platform</text>
+<text x="670" y="865" font-size="14" fill="#d6f0ec" >Ready for a whole team from the first sign-in</text>
+<rect x="670" y="878" width="139" height="26" rx="13" fill="rgba(255,255,255,0.16)"/>
+<text x="740" y="896" font-size="13" fill="#ffffff" text-anchor="middle">Web UI over HTTPS</text>
+<rect x="815" y="878" width="125" height="26" rx="13" fill="rgba(255,255,255,0.16)"/>
+<text x="878" y="896" font-size="13" fill="#ffffff" text-anchor="middle">Users and roles</text>
+<rect x="670" y="912" width="181" height="26" rx="13" fill="rgba(255,255,255,0.16)"/>
+<text x="760" y="930" font-size="13" fill="#ffffff" text-anchor="middle">Organisations (tenants)</text>
+<rect x="857" y="912" width="104" height="26" rx="13" fill="rgba(255,255,255,0.16)"/>
+<text x="909" y="930" font-size="13" fill="#ffffff" text-anchor="middle">Setup wizard</text>
+<rect x="580" y="972" width="520" height="160" rx="14" fill="#064a42"/>
+<circle cx="626" cy="1052" r="26" fill="rgba(255,255,255,0.14)"/>
+<g transform="translate(611.82 1037.82) scale(1.1818)" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></g>
+<text x="670" y="1016" font-size="22" fill="#ffffff" font-family="Montserrat, Inter, system-ui, sans-serif" font-weight="500">Foundation</text>
+<text x="670" y="1037" font-size="14" fill="#d6f0ec" >One image, nothing to assemble</text>
+<rect x="670" y="1050" width="132" height="26" rx="13" fill="rgba(255,255,255,0.16)"/>
+<text x="736" y="1068" font-size="13" fill="#ffffff" text-anchor="middle">Ubuntu 26.04 LTS</text>
+<rect x="808" y="1050" width="111" height="26" rx="13" fill="rgba(255,255,255,0.16)"/>
+<text x="864" y="1068" font-size="13" fill="#ffffff" text-anchor="middle">Docker Engine</text>
+<rect x="925" y="1050" width="139" height="26" rx="13" fill="rgba(255,255,255,0.16)"/>
+<text x="994" y="1068" font-size="13" fill="#ffffff" text-anchor="middle">Automatic updates</text>
+<rect x="670" y="1084" width="125" height="26" rx="13" fill="rgba(255,255,255,0.16)"/>
+<text x="732" y="1102" font-size="13" fill="#ffffff" text-anchor="middle">Single VHD disk</text>
+<line x1="464" y1="364" x2="555" y2="364" stroke="#0a6a5e" stroke-width="2" stroke-linecap="round" marker-end="url(#ah)"/>
+<text x="512" y="352" font-size="13" fill="#0a6a5e" text-anchor="middle" font-weight="600">HTTPS</text>
+<line x1="1120" y1="364" x2="1211" y2="364" stroke="#0a6a5e" stroke-width="2" stroke-linecap="round" marker-end="url(#ah)"/>
+<text x="1168" y="352" font-size="13" fill="#0a6a5e" text-anchor="middle" font-weight="600">inference</text>
+<line x1="1120" y1="708" x2="1211" y2="708" stroke="#0a6a5e" stroke-width="2" stroke-linecap="round" marker-end="url(#ah)"/>
+<text x="1168" y="696" font-size="13" fill="#0a6a5e" text-anchor="middle" font-weight="600">SSH, APIs</text>
+<line x1="1216" y1="1052" x2="1125" y2="1052" stroke="#0a6a5e" stroke-width="2" stroke-linecap="round" marker-end="url(#ah)"/>
+<text x="1168" y="1040" font-size="13" fill="#0a6a5e" text-anchor="middle" font-weight="600">updates</text>
+<rect x="64.5" y="304.5" width="399" height="119" rx="16" fill="#ffffff" stroke="#bcd6d3"/>
+<circle cx="110" cy="364.0" r="22" fill="#e6f0ef"/>
+<g transform="translate(98.00 352.00) scale(1.0000)" fill="none" stroke="#0a6a5e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M7 6.5h.01M10 6.5h.01"/></g>
+<text x="148" y="349" font-size="19" fill="#072624" font-family="Montserrat, Inter, system-ui, sans-serif" font-weight="500">Your team</text>
+<text x="148" y="372" font-size="15" fill="#4a5c5b" >Sign in from any browser. Everyone</text>
+<text x="148" y="394" font-size="15" fill="#4a5c5b" >shares one agent and one memory.</text>
+<rect x="1216.5" y="274.5" width="399" height="179" rx="16" fill="#ffffff" stroke="#bcd6d3"/>
+<circle cx="1262" cy="364.0" r="22" fill="#e6f0ef"/>
+<g transform="translate(1250.00 352.00) scale(1.0000)" fill="none" stroke="#0a6a5e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5L18 18M6 18l2.5-2.5M15.5 8.5L18 6"/></g>
+<text x="1300" y="327" font-size="19" fill="#072624" font-family="Montserrat, Inter, system-ui, sans-serif" font-weight="500">AI models</text>
+<text x="1300" y="350" font-size="15" fill="#4a5c5b" >ARAMIRA.ai inference service in the</text>
+<text x="1300" y="372" font-size="15" fill="#4a5c5b" >EU, API key included. No GPU needed.</text>
+<text x="1300" y="394" font-size="15" fill="#0a6a5e" font-weight="600">Or fully on-premises, on your</text>
+<text x="1300" y="416" font-size="15" fill="#0a6a5e" font-weight="600">own GPUs.</text>
+<rect x="1216.5" y="618.5" width="399" height="179" rx="16" fill="#ffffff" stroke="#bcd6d3"/>
+<circle cx="1262" cy="708.0" r="22" fill="#e6f0ef"/>
+<g transform="translate(1250.00 696.00) scale(1.0000)" fill="none" stroke="#0a6a5e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="7" rx="1.5"/><rect x="3" y="13" width="18" height="7" rx="1.5"/><path d="M7 7.5h.01M7 16.5h.01"/></g>
+<text x="1300" y="682" font-size="19" fill="#072624" font-family="Montserrat, Inter, system-ui, sans-serif" font-weight="500">Your infrastructure</text>
+<text x="1300" y="705" font-size="15" fill="#4a5c5b" >Linux servers over SSH, plus</text>
+<text x="1300" y="727" font-size="15" fill="#4a5c5b" >LogMan.io, GitLab, GitHub and any</text>
+<text x="1300" y="749" font-size="15" fill="#4a5c5b" >web API. You decide what it can reach.</text>
+<rect x="1216.5" y="982.5" width="399" height="139" rx="16" fill="#ffffff" stroke="#bcd6d3"/>
+<circle cx="1262" cy="1052.0" r="22" fill="#e6f0ef"/>
+<g transform="translate(1250.00 1040.00) scale(1.0000)" fill="none" stroke="#0a6a5e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11a8 8 0 0 0-14.3-4.9L4 8"/><path d="M4 3v5h5"/><path d="M4 13a8 8 0 0 0 14.3 4.9L20 16"/><path d="M20 21v-5h-5"/></g>
+<text x="1300" y="1037" font-size="19" fill="#072624" font-family="Montserrat, Inter, system-ui, sans-serif" font-weight="500">Updates</text>
+<text x="1300" y="1060" font-size="15" fill="#4a5c5b" >New software, skills and OS</text>
+<text x="1300" y="1082" font-size="15" fill="#4a5c5b" >patches arrive on their own.</text>
+<rect x="64" y="520" width="400" height="314" rx="16" fill="#ecf5f4"/>
+<text x="88" y="565" font-size="19" fill="#072624" font-family="Montserrat, Inter, system-ui, sans-serif" font-weight="500">Nothing else to bring</text>
+<path d="M89 604l3.5 3.5 6.5-7" fill="none" stroke="#14a38f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="110" y="610" font-size="15" fill="#4a5c5b" >No GPU to buy: the AI models come</text>
+<text x="110" y="632" font-size="15" fill="#4a5c5b" >as a service</text>
+<path d="M89 658l3.5 3.5 6.5-7" fill="none" stroke="#14a38f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="110" y="664" font-size="15" fill="#4a5c5b" >No database to install or look after</text>
+<path d="M89 690l3.5 3.5 6.5-7" fill="none" stroke="#14a38f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="110" y="696" font-size="15" fill="#4a5c5b" >No container platform to run</text>
+<path d="M89 722l3.5 3.5 6.5-7" fill="none" stroke="#14a38f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="110" y="728" font-size="15" fill="#4a5c5b" >No plugins to hunt for: skills for</text>
+<text x="110" y="750" font-size="15" fill="#4a5c5b" >Linux, LogMan.io, GitLab and GitHub</text>
+<text x="110" y="772" font-size="15" fill="#4a5c5b" >ship in the box</text>
+<path d="M89 798l3.5 3.5 6.5-7" fill="none" stroke="#14a38f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="110" y="804" font-size="15" fill="#4a5c5b" >One download and a two-screen setup</text>
+<rect x="500" y="1172" width="680" height="56" rx="12" fill="#dcefec"/>
+<text x="562" y="1205" font-size="15" fill="#072624" font-weight="700">Runs on</text>
+<text x="628" y="1205" font-size="15" fill="#072624" >VirtualBox · Proxmox VE · Microsoft Azure · any x86-64 hypervisor</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo2MDE5NjljMy04Yjc0LTQzZjEtODllMy0wZTI0N2FkN2RmZjQAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaAt+YyR+1Ul5VbwJ50hm+JkAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDplMDRhN2RiOC0yYzE1LTQ3ZjYtYTdiZS02NmJiMjI1YTRiZDJscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNo+fqQ5tLDLJ+MypzFH3bdeQAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFgggmJkS5znZJHDFGJsw/PjU6nRHXifupkSER8RkE3+/t6kZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaFvQ4o/Xo/t5pQ3N8BR+0fIAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIAM/2udPLEQpSb8bR3V7/3gii4IRVXk+xHbBzb+fHiquZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GTdTZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjYwMTk2OWMzLThiNzQtNDNmMS04OWUzLTBlMjQ3YWQ3ZGZmNC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjBjYjE0ZDc3LWM5ZGEtNDE4MC1iMzVkLTMyOWI1MzA4ODg2YXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCCCYmRLnOdkkcMUYmzD8+NTqdEdeJ+6mRIRHxGQTf7+3qJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggRVSLllo6u9emMUR09GBDY0oxPBQRkrzRFNvH1n1z0WmiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggsHLpu57mWmIAEocS1YQkxxnpA+4SFKU8UzcuI6Ji3xh0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQCAGdJLaJwmtN8SLL7SzskT+2iFZke7PaO1IX2vQX344Ol8IfsSevT8KIYtgN5fKqe294XQ56RP0bKuwsbMrq2U=</c2pa:manifest></metadata></svg>

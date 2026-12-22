@@ -1,0 +1,91 @@
+/* Designer token sheet for the ARAMIRA.ai kit.
+   Change colours, type and spacing here. Layout stays in the screen CSS.
+   Load this file last so it wins over the product stylesheets. */
+
+:root {
+  /* Colour --------------------------------------------------------------- */
+  --accent: #14a38f;
+  --accent-dark: #064a42;
+  --accent-ink: #0a6a5e;
+
+  --page: #f4f8f8;
+  --surface: #ffffff;
+  --surface-2: #f7fbfb;
+  --sunken: #e6f0ef;
+  --hero-ground: #ecf5f4;
+  --band-ground: #ffffff;
+
+  --line: #d4e5e3;
+  --line-strong: #bcd6d3;
+  --line-soft: rgba(6, 40, 38, .09);
+
+  --ink: #4a5c5b;
+  --ink-strong: #072624;
+
+  --signal: #d14a0f;
+  --signal-ink: #ba480f;
+  --signal-wash: rgba(209, 74, 15, .10);
+  --danger: #b42318;
+
+  --glow: rgba(20, 163, 143, .20);
+  --white: #ffffff;
+
+  /* Type ----------------------------------------------------------------- */
+  --font: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-display: "Montserrat", "Inter", system-ui, sans-serif;
+  --font-ui: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --heading-weight: 500;
+  --text-size: 16px;
+  --text-leading: 1.5;
+  --ui-text-size: 14px;
+  --ui-leading: 1.5;
+  --docs-text-size: 0.8rem;
+  --docs-leading: 1.6;
+
+  /* Spacing and shape ---------------------------------------------------- */
+  --pad-x: clamp(16px, 0.85rem + 1.4vw, 32px);
+  --section-y: clamp(44px, 1.7rem + 4.4vw, 76px);
+  --band-y: clamp(56px, 2rem + 6vw, 100px);
+  --header-h: 72px;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --radius-card: 10px;
+  --radius-pill: 20px;
+  --radius-panel: 20px;
+  --ui-header-h: 56px;
+  --ui-sidebar-w: 220px;
+  --ui-card-pad: 1.25rem;
+  --docs-content-pad: 1.2rem;
+}
+
+/* Product UI dark theme. Marketing site and docs stay light. */
+[data-theme="dark"] {
+  --accent: #3dcfb8;
+  --accent-dark: #14a38f;
+  --accent-ink: #7ee0d0;
+
+  --page: #041614;
+  --surface: #0a2c29;
+  --surface-2: #0e3834;
+  --sunken: #072624;
+  --hero-ground: #072624;
+
+  --line: #1d4d48;
+  --line-strong: #2a6a63;
+  --line-soft: rgba(214, 240, 236, .10);
+
+  --ink: #c5ddd9;
+  --ink-strong: #f4f8f8;
+
+  --signal: #f08a55;
+  --signal-ink: #f0a07a;
+  --signal-wash: rgba(240, 138, 85, .16);
+  --danger: #f0a8a2;
+
+  --glow: rgba(61, 207, 184, .22);
+}

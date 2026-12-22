@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<title>How it works | ARAMIRA.ai</title>
+<meta name="description" content="How ARAMIRA.ai is installed and used: a virtual machine on your hypervisor, a one-time setup in the browser, a description of your infrastructure, and an AI agent your team talks to.">
+<link rel="canonical" href="https://www.aramira.ai/en/how-it-works/">
+<link rel="alternate" hreflang="en" href="https://www.aramira.ai/en/how-it-works/">
+<link rel="alternate" hreflang="x-default" href="https://www.aramira.ai/en/how-it-works/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ARAMIRA.ai">
+<meta property="og:title" content="How it works | ARAMIRA.ai">
+<meta property="og:description" content="How ARAMIRA.ai is installed and used: a virtual machine on your hypervisor, a one-time setup in the browser, a description of your infrastructure, and an AI agent your team talks to.">
+<meta property="og:url" content="https://www.aramira.ai/en/how-it-works/">
+<meta property="og:locale" content="en">
+<meta property="og:image" content="https://www.aramira.ai/static/img/og-aramira.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="ARAMIRA.ai">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../../static/css/theme-aramira.css?v=20261219233649">
+<style>:root{--art:url("../../static/img/art-aramira.svg?v=20261219233649")}</style>
+<link rel="stylesheet" href="../../static/css/site.css?v=20261219233649">
+<link rel="preload" href="../../static/fonts/montserrat-500.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="../../static/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="../../favicon.ico?v=20261219233649" sizes="48x48">
+<link rel="icon" type="image/png" sizes="16x16" href="../../static/favicon/favicon-16x16.png?v=20261219233649">
+<link rel="icon" type="image/png" sizes="32x32" href="../../static/favicon/favicon-32x32.png?v=20261219233649">
+<link rel="icon" type="image/png" sizes="96x96" href="../../static/favicon/favicon-96x96.png?v=20261219233649">
+<link rel="icon" type="image/png" sizes="192x192" href="../../static/favicon/android-icon-192x192.png?v=20261219233649">
+<link rel="apple-touch-icon" sizes="180x180" href="../../static/favicon/apple-icon-180x180.png?v=20261219233649">
+<link rel="manifest" href="../../site.webmanifest?v=20261219233649">
+<meta name="msapplication-TileColor" content="#ffffff">
+<meta name="msapplication-TileImage" content="../../static/favicon/ms-icon-144x144.png?v=20261219233649">
+<meta name="msapplication-config" content="../../browserconfig.xml?v=20261219233649">
+<script src="../../static/js/site.js?v=20261219233649" defer></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "ARAMIRA.ai O\u00dc",
+  "url": "https://www.aramira.ai",
+  "description": "How ARAMIRA.ai is installed and used: a virtual machine on your hypervisor, a one-time setup in the browser, a description of your infrastructure, and an AI agent your team talks to.",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Tornim\u00e4e tn 5",
+    "addressLocality": "Tallinn",
+    "postalCode": "10145",
+    "addressCountry": "EE"
+  },
+  "email": "support@aramira.ai",
+  "sameAs": []
+}
+</script>
+<link rel="stylesheet" href="../../../tokens.css">
+<link rel="stylesheet" href="../../../kit-chrome.css">
+<script src="../../../kit-runtime.js" defer></script>
+</head>
+<body data-page="how">
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap site-header__inner">
+
+    <a class="logo" href="../index.html">
+      <img class="logo__mark" src="../../static/img/logo-aramira.svg?v=20261219233649" alt="" width="26" height="26">
+      <span class="logo__text">ARAMIRA<strong>.ai</strong>
+        <span class="logo__sub">AIOps agent</span>
+      </span>
+    </a>
+
+    <input type="checkbox" id="navtoggle" class="navtoggle" aria-label="Open menu">
+    <label for="navtoggle" class="navtoggle__btn" aria-hidden="true">
+      <span class="navtoggle__bars"></span>
+    </label>
+    <label for="navtoggle" class="navdrawer__scrim" aria-hidden="true"></label>
+
+    <nav class="site-nav" aria-label="ARAMIRA.ai">
+      <ul class="site-nav__list">
+        <li>
+          <a href="index.html"
+aria-current="page">How it works</a>
+        </li>
+        <li>
+          <a href="../use-cases/index.html"
+>Use cases</a>
+        </li>
+        <li>
+          <a href="../pricing/index.html"
+>Pricing</a>
+        </li>
+        <li>
+          <a href="../beta/index.html"
+>Beta</a>
+        </li>
+        <li>
+          <a href="../../../docs/index.html"
+>Docs</a>
+        </li>
+        <li>
+          <a href="../contact/index.html"
+>Contact</a>
+        </li>
+        <li>
+          <a href="https://www.aramira.ai/portal/"
+>Sign in</a>
+        </li>
+      </ul>
+      <a class="btn btn--primary site-nav__cta" href="../beta/index.html">Join the beta</a>
+    </nav>
+
+    <div class="site-nav__end">
+      <a class="btn btn--primary btn--sm" href="../beta/index.html">Join the beta</a>
+    </div>
+
+  </div>
+</header>
+<main id="main">
+<section class="hero hero--long">
+  <div class="hero__bg" aria-hidden="true"></div>
+  <div class="wrap">
+    <h1>One virtual machine. One browser tab. One agent that knows your IT.</h1>
+<p class="lead">ARAMIRA.ai ships as a ready-to-run virtual machine. You start it on your hypervisor, finish the setup in a web browser and tell the agent about your infrastructure. From then on, your team works with it like with a colleague.</p>    <p class="actions">
+  <a class="btn btn--primary" href="../beta/index.html"
+>Join the beta</a>
+  <a class="btn btn--secondary" href="../../../docs/install/index.html"
+>Installation guide</a>
+</p>
+
+  </div>
+</section>
+
+
+<section class="band">
+  <div class="wrap">
+    <div class="band__head">
+<h2>Four steps to a running ARAMIRA.ai</h2></div>
+
+    <ol class="steps row4 row4--compact">
+      <li class="steps__item">
+        <h3>Download</h3>
+        <p>Download the disk image and check its SHA-256 checksum. Beta users get the link and the checksum in their welcome email.</p>
+      </li>
+      <li class="steps__item">
+        <h3>Create the VM</h3>
+        <p>Create a virtual machine around the disk on VirtualBox, Proxmox VE or Microsoft Azure, and start it.</p>
+      </li>
+      <li class="steps__item">
+        <h3>Open the address</h3>
+        <p>After a few minutes the VM&#39;s console shows its network address. Open it in a browser.</p>
+      </li>
+      <li class="steps__item">
+        <h3>Run the setup</h3>
+        <p>A one-time wizard sets the administrator password and the address users will use. Then connect the AI models and create user accounts.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+
+<section class="band">
+  <div class="wrap">
+
+    <div class="band__head">
+<h2>The agent is as useful as what it knows and can reach</h2></div>
+
+    <div class="grid">
+      <article class="card">
+        <h3>Describe your infrastructure</h3>
+        <p>An administrator writes down, in plain language, what you run: sites and networks, key systems, services, where logs come from, and the rules the agent must follow. Start small and add to it over time.</p>
+      </article>
+      <article class="card">
+        <h3>Give it access</h3>
+        <p>SSH keys and API keys let the agent look at your systems for itself. You decide which systems it may reach, and how.</p>
+      </article>
+      <article class="card">
+        <h3>Give it a personality</h3>
+        <p>Each user sets up how the agent talks to them: language, level of detail, tone. It is set per user, at first sign-in.</p>
+      </article>
+    </div>
+
+  </div>
+</section>
+
+
+<section class="band">
+  <div class="wrap">
+    <div class="band__head">
+<h2>Our inference service or your own hardware. Your choice.</h2><p class="lead">ARAMIRA.ai always runs in your network. The AI models that power it can run in two places, with the same open-weight models either way.</p></div>
+
+    <div class="stack">
+      <article class="stack__item">
+        <h3>ARAMIRA.ai inference service (EU)</h3>
+        <p>The default. The administrator enters an API key during setup and the agent uses models served from our inference service operated in the European Union. No GPU hardware needed on your side.</p>
+      </article>
+      <article class="stack__item">
+        <h3>Fully on-premises, including inference</h3>
+        <p>For air-tight environments we build the whole stack on your premises: ARAMIRA.ai plus the AI inference on your own GPU servers, sized for your users and workload. No prompt or answer leaves your infrastructure. Write to us to plan it.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+
+<section class="band">
+  <div class="wrap">
+    <div class="band__head">
+<h2>What the virtual machine needs</h2></div>
+
+    <div class="tablewrap">
+      <table class="ftable">
+        <thead>
+          <tr>
+            <th scope="col">Resource</th>
+            <th scope="col">Minimum</th>
+            <th scope="col">Recommended</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">vCPU cores</th>
+<td><span class="ftable__val">2</span></td><td><span class="ftable__val">4</span></td>          </tr>
+          <tr>
+            <th scope="row">Memory</th>
+<td><span class="ftable__val">4 GB</span></td><td><span class="ftable__val">8 GB</span></td>          </tr>
+          <tr>
+            <th scope="row">Disk<small>Grow the disk soon after you start using ARAMIRA.ai</small></th>
+<td><span class="ftable__val">62 GiB (as shipped)</span></td><td><span class="ftable__val">200 GB</span></td>          </tr>
+          <tr>
+            <th scope="row">CPU with AVX</th>
+<td class="yes"><span class="visually-hidden">Yes</span></td><td class="yes"><span class="visually-hidden">Yes</span></td>          </tr>
+          <tr>
+            <th scope="row">Outbound HTTPS (TCP 443)<small>To the AI inference service and the component registry</small></th>
+<td class="yes"><span class="visually-hidden">Yes</span></td><td class="yes"><span class="visually-hidden">Yes</span></td>          </tr>
+        </tbody>
+      </table>
+    </div>
+    <ul class="tablenotes">
+      <li><strong>Host.</strong> A 64-bit Intel or AMD (x86-64) host with hardware virtualization: Windows, Linux or macOS on Intel. Macs with Apple silicon cannot run the image at this moment.</li>
+      <li><strong>Network.</strong> Your users open ARAMIRA.ai in a browser, so the VM must sit on a network they can reach, ideally with a fixed address or a DNS name. An outbound proxy is not supported yet.</li>
+    </ul>
+  </div>
+</section>
+
+
+<section class="band">
+  <div class="wrap">
+    <div class="band__head">
+<h2>Questions</h2></div>
+
+    <div class="faq">
+      <details class="faq__item">
+        <summary>Which hypervisors are supported?</summary>
+        <p>VirtualBox, Proxmox VE and Microsoft Azure have step-by-step guides. The image is a standard fixed-size VHD with virtio drivers; if you need another platform, write to us.</p>
+      </details>
+      <details class="faq__item">
+        <summary>Which AI models does the agent use?</summary>
+        <p>Open-weight models, currently from the DeepSeek and Qwen families, served by our AI inference service operated in the European Union, or by inference we build on your own hardware. The administrator connects them during setup.</p>
+      </details>
+      <details class="faq__item">
+        <summary>Does ARAMIRA.ai need internet access?</summary>
+        <p>Yes. The VM downloads its components and uses the AI inference service over HTTPS (TCP 443). If your firewall restricts outbound traffic, we send you the list of hosts to allow.</p>
+      </details>
+      <details class="faq__item">
+        <summary>Can the whole thing run on-premises, without any cloud?</summary>
+        <p>Yes. Besides the ARAMIRA.ai virtual machine, we can deliver the AI inference on your own GPU servers, so the agent, the models and all your data stay inside your infrastructure. Write to support@aramira.ai to plan an on-premises installation.</p>
+      </details>
+      <details class="faq__item">
+        <summary>What does it cost?</summary>
+        <p>The VM is free to run with your own models. AI from our EU-hosted inference starts with a free 10M-token trial, then pay as you go or a Team or Sovereign subscription. See Pricing.</p>
+      </details>
+      <details class="faq__item">
+        <summary>Who can use it?</summary>
+        <p>Everyone you create a user for. Administrators configure the AI models, users and the Library; regular users work with the agent.</p>
+      </details>
+    </div>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Which hypervisors are supported?",
+          "acceptedAnswer": {"@type": "Answer", "text": "VirtualBox, Proxmox VE and Microsoft Azure have step-by-step guides. The image is a standard fixed-size VHD with virtio drivers; if you need another platform, write to us."}
+        },        {
+          "@type": "Question",
+          "name": "Which AI models does the agent use?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Open-weight models, currently from the DeepSeek and Qwen families, served by our AI inference service operated in the European Union, or by inference we build on your own hardware. The administrator connects them during setup."}
+        },        {
+          "@type": "Question",
+          "name": "Does ARAMIRA.ai need internet access?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Yes. The VM downloads its components and uses the AI inference service over HTTPS (TCP 443). If your firewall restricts outbound traffic, we send you the list of hosts to allow."}
+        },        {
+          "@type": "Question",
+          "name": "Can the whole thing run on-premises, without any cloud?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Yes. Besides the ARAMIRA.ai virtual machine, we can deliver the AI inference on your own GPU servers, so the agent, the models and all your data stay inside your infrastructure. Write to support@aramira.ai to plan an on-premises installation."}
+        },        {
+          "@type": "Question",
+          "name": "What does it cost?",
+          "acceptedAnswer": {"@type": "Answer", "text": "The VM is free to run with your own models. AI from our EU-hosted inference starts with a free 10M-token trial, then pay as you go or a Team or Sovereign subscription. See Pricing."}
+        },        {
+          "@type": "Question",
+          "name": "Who can use it?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Everyone you create a user for. Administrators configure the AI models, users and the Library; regular users work with the agent."}
+        }      ]
+    }
+    </script>
+  </div>
+</section>
+
+
+<section class="band band--cta">
+  <div class="wrap">
+    <div class="panel">
+      <h2>See it on your own infrastructure</h2>
+<p class="lead">Beta users get the image, an API key for the AI models and the installation guide.</p>      <p class="actions">
+  <a class="btn btn--primary" href="../beta/index.html"
+>Join the beta</a>
+  <a class="btn btn--secondary" href="../../../docs/index.html"
+>Read the documentation</a>
+</p>
+
+    </div>
+  </div>
+</section>
+
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap site-footer__grid">
+
+    <div>
+      <h2 class="site-footer__heading site-footer__heading--logo">
+        <img class="site-footer__mark" src="../../static/img/mark-aramira.png?v=20261219233649" alt="" height="24">
+        <span>ARAMIRA.ai OÜ</span>
+      </h2>
+      <address>
+        <a href="https://ariregister.rik.ee/eng/company/17668297" target="_blank" rel="noopener">
+ARAMIRA.ai OÜ, Tornimäe tn 5<br>10145 Tallinn, Estonia        </a><br>
+        <a href="mailto:support@aramira.ai">support@aramira.ai</a>
+      </address>
+      <ul class="linklist">
+      </ul>
+    </div>
+
+    <div>
+      <h2 class="site-footer__heading">
+        <span>ARAMIRA.ai</span>
+      </h2>
+      <ul class="linklist">
+        <li><a href="index.html">How it works</a></li>
+        <li><a href="../use-cases/index.html">Use cases</a></li>
+        <li><a href="../pricing/index.html">Pricing</a></li>
+        <li><a href="../beta/index.html">Beta</a></li>
+        <li><a href="../../../docs/index.html">Docs</a></li>
+        <li><a href="../contact/index.html">Contact</a></li>
+        <li><a href="https://www.aramira.ai/portal/">Sign in</a></li>
+      </ul>
+    </div>
+
+    <div class="site-footer__panel">
+      <h2 class="site-footer__heading">Try it in your own environment</h2>
+      <a class="btn btn--primary"
+         href="../beta/index.html">Join the beta</a>
+      <a class="btn btn--secondary"
+         href="../../../docs/index.html">Documentation</a>
+      <a class="btn btn--secondary"
+         href="mailto:support@aramira.ai">Write to us</a>
+    </div>
+
+  </div>
+
+  <div class="wrap site-footer__legal">
+    <p>&copy; 2026 ARAMIRA.ai OÜ. All rights reserved.</p>
+    <p>ARAMIRA.ai OÜ, registry code 17668297, Tallinn, Estonia. Built and operated in the European Union.</p>
+    <ul class="site-footer__langs site-footer__policies">
+      <li><a href="../terms/index.html">Terms of service</a></li>
+      <li><a href="../privacy-policy/index.html">Privacy policy</a></li>
+      <li><a href="../refund-policy/index.html">Refund policy</a></li>
+    </ul>
+    <ul class="site-footer__langs">
+      <li><a href="index.html" hreflang="en"
+aria-current="true">English</a></li>
+    </ul>
+  </div>
+</footer><a class="kit-chip" href="../../../index.html">Kit home</a>
+</body>
+</html>

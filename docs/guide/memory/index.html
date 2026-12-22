@@ -1,0 +1,1725 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="How ARAMIRA.ai remembers things between conversations, what it stores as facts, and how to review and correct them.">
+      
+      
+      
+        <link rel="canonical" href="../../guide/memory/">
+      
+      
+        <link rel="prev" href="../schedules/">
+      
+      
+        <link rel="next" href="../library/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.6">
+    
+    <title>Memory and facts - ARAMIRA.ai documentation</title>
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.484c7ddc.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/aramira.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ARAMIRA.ai">
+  <meta property="og:title" content="Memory and facts - ARAMIRA.ai documentation">
+  <meta property="og:description" content="How ARAMIRA.ai remembers things between conversations, what it stores as facts, and how to review and correct them.">
+  <meta property="og:url" content="../../guide/memory/">
+  <meta property="og:locale" content="en">
+  <meta property="og:image" content="../../../web/static/img/og-aramira.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="ARAMIRA.ai">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="stylesheet" href="../../../tokens.css">
+<link rel="stylesheet" href="../../../docs-overlay.css">
+<link rel="stylesheet" href="../../../kit-chrome.css">
+<script src="../../../kit-runtime.js" defer></script>
+</head>
+  
+  
+    
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="teal" data-md-color-accent="teal">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#memory-and-facts" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../../../web/en/index.html" title="ARAMIRA.ai documentation" class="md-header__button md-logo" aria-label="ARAMIRA.ai documentation" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            ARAMIRA.ai documentation
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Memory and facts
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+    
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../../../web/en/index.html" title="ARAMIRA.ai documentation" class="md-nav__button md-logo" aria-label="ARAMIRA.ai documentation" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    ARAMIRA.ai documentation
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Install
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Install
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../install/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Overview and requirements
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../install/download/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Download the image
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../install/virtualbox/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    VirtualBox
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../install/proxmox/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Proxmox VE
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../install/qemu-kvm/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    QEMU/KVM
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../install/azure/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Microsoft Azure
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    First run
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    First run
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../first-run/setup/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Set up ARAMIRA.ai
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../first-run/ai-admin/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Make a user an administrator
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../first-run/first-steps/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    First steps
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../first-run/infrastructure/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Describe your infrastructure
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../first-run/network-and-names/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Network address and names
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Use ARAMIRA.ai
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Use ARAMIRA.ai
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Overview
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../conversations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Conversations
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sandboxes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sandboxes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../shares/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Shares
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../schedules/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Schedules
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Memory and facts
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Memory and facts
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#three-places-for-durable-knowledge" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Three places for durable knowledge
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#what-a-fact-is" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What a fact is
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#how-facts-are-created" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        How facts are created
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="How facts are created">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#facts-from-untrusted-sources-need-your-approval" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Facts from untrusted sources need your approval
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#how-facts-are-used" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        How facts are used
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="How facts are used">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#facts-or-inframd" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Facts or infra.md?
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#who-sees-facts" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Who sees facts
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#review-and-correct-facts" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Review and correct facts
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#how-long-facts-are-kept-and-where-they-go" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        How long facts are kept, and where they go
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#good-practice" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Good practice
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#under-the-hood" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Under the hood
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../library/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Library
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Use cases
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Use cases
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../use-cases/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    What you can ask ARAMIRA.ai
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../use-cases/unifi-ip-address-conflict/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Investigate a UniFi IP address conflict
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reference
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Reference
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/network/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Network requirements
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/troubleshooting/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Troubleshooting
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#three-places-for-durable-knowledge" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Three places for durable knowledge
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#what-a-fact-is" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What a fact is
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#how-facts-are-created" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        How facts are created
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="How facts are created">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#facts-from-untrusted-sources-need-your-approval" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Facts from untrusted sources need your approval
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#how-facts-are-used" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        How facts are used
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="How facts are used">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#facts-or-inframd" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Facts or infra.md?
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#who-sees-facts" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Who sees facts
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#review-and-correct-facts" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Review and correct facts
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#how-long-facts-are-kept-and-where-they-go" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        How long facts are kept, and where they go
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#good-practice" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Good practice
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#under-the-hood" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Under the hood
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="memory-and-facts">Memory and facts<a class="headerlink" href="#memory-and-facts" title="Permanent link">&para;</a></h1>
+<p>A conversation with ARAMIRA.ai does not start from zero. The agent keeps
+durable knowledge between conversations, so that you do not have to explain
+your environment, your conventions or past lessons again each time.</p>
+<h2 id="three-places-for-durable-knowledge">Three places for durable knowledge<a class="headerlink" href="#three-places-for-durable-knowledge" title="Permanent link">&para;</a></h2>
+<p>ARAMIRA.ai keeps durable knowledge in three places. Each has one job:</p>
+<table>
+<thead>
+<tr>
+<th>What</th>
+<th>Where it lives</th>
+<th>Who it belongs to</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Personality</strong>: tone, language, time zone, how the agent works with you</td>
+<td><code>/AI/Soul/SOUL.md</code> in the Library</td>
+<td>You (each user has their own)</td>
+<td>"Answer in Czech, be brief, push back when I am wrong"</td>
+</tr>
+<tr>
+<td><strong>Facts</strong>: durable truths, conventions, gotchas, lessons from mistakes</td>
+<td>The <code>facts</code> share (<strong>AI &gt; Shares &gt; facts</strong>)</td>
+<td>The whole tenant</td>
+<td>"Backups on <code>bkp01</code> run at 02:00; never restart it during the run"</td>
+</tr>
+<tr>
+<td><strong>Skills</strong>: repeatable procedures</td>
+<td><code>/AI/Skills/</code> in the Library</td>
+<td>The whole tenant</td>
+<td>"How we deploy a new web server"</td>
+</tr>
+</tbody>
+</table>
+<p>Conversations themselves are kept too, under <strong>AI &gt; Conversations</strong>, but the
+agent does not treat old conversations as memory. Anything worth keeping
+becomes a fact or a skill.</p>
+<p>Your infrastructure description, <code>infra.md</code>, is part of the sysadmin skill.
+It lives in the Library at <code>/AI/Skills/AIOps/sysadmin/references/infra.md</code>.</p>
+<h2 id="what-a-fact-is">What a fact is<a class="headerlink" href="#what-a-fact-is" title="Permanent link">&para;</a></h2>
+<p>A fact is one short, durable piece of knowledge, stored as one Markdown file.
+The agent stores something as a fact only if it passes four tests:</p>
+<ul>
+<li><strong>Durable</strong>: still true next week. Conversation details and temporary states
+  are not facts.</li>
+<li><strong>Reusable</strong>: useful in another task, not only in the one just finished.</li>
+<li><strong>New</strong>: not already stored. If a similar fact exists, the agent updates it
+  instead of adding a second one.</li>
+<li><strong>Not recorded elsewhere</strong>: not something a repository, a configuration file
+  or another system already keeps.</li>
+</ul>
+<p>Each fact carries its tags, its scope (where it applies, for example
+everywhere or one system), where it came from, how much it can be trusted,
+when it was created and when it was last checked. Facts about things that can
+change silently, such as file paths, versions or endpoints, are marked
+<strong>volatile</strong>, so the agent checks them again before it relies on them.</p>
+<h2 id="how-facts-are-created">How facts are created<a class="headerlink" href="#how-facts-are-created" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>When you ask.</strong> Tell the agent, for example <em>"Remember that the backup
+  server is <code>bkp01</code> and backups run at 02:00"</em>, or <em>"Never restart <code>db-01</code>
+  without asking me first."</em></li>
+<li><strong>When the agent learns something.</strong> After non-trivial work, the agent
+  checks whether it learned something durable, for example the cause of a
+  problem it solved. If so, it hands the candidate to a separate step that
+  applies the four tests above, checks for duplicates, and writes the fact.</li>
+</ul>
+<p>Many candidates are rejected. That is intended: a small, correct memory is
+more useful than a large, noisy one.</p>
+<p>The agent does not ask before it stores a fact from a trusted source, such as
+something you told it. You still see it happen: the write shows up in the
+conversation as a step the agent hands to a helper (a <code>delegate</code> call).</p>
+<h3 id="facts-from-untrusted-sources-need-your-approval">Facts from untrusted sources need your approval<a class="headerlink" href="#facts-from-untrusted-sources-need-your-approval" title="Permanent link">&para;</a></h3>
+<p>Information that an outside party could have written, such as log content,
+web pages, threat intelligence or customer documents, is <strong>untrusted</strong>.
+Before the agent stores a fact derived from such a source, it asks you to
+approve the exact text. It stores such facts as plain data, never as
+instructions. This protects the memory against <em>memory poisoning</em>: text
+planted in a log that tries to change how the agent behaves in later
+conversations.</p>
+<h2 id="how-facts-are-used">How facts are used<a class="headerlink" href="#how-facts-are-used" title="Permanent link">&para;</a></h2>
+<p>The agent never loads the whole memory into a conversation. Instead:</p>
+<ol>
+<li>With every message you send, ARAMIRA.ai looks up facts that may relate to
+   it and offers them to the agent as candidates: at most five, and only
+   facts that are close enough in meaning to your message.</li>
+<li>The agent reads a candidate fact before it relies on it, and it checks
+   volatile facts against reality.</li>
+<li>When it needs more, the agent searches the facts by tag, by exact text
+   (for example an IP address or a host name) or by meaning.</li>
+</ol>
+<p>There is no limit on the number of facts. A large store with duplicates makes
+recall worse, though, which is why it pays to clean up now and then (see
+below).</p>
+<h3 id="facts-or-inframd">Facts or infra.md?<a class="headerlink" href="#facts-or-inframd" title="Permanent link">&para;</a></h3>
+<p>Use <a href="../../first-run/infrastructure/"><code>infra.md</code></a> for the complete, structured
+picture of your infrastructure: hosts, networks, access. The agent reads it as
+a whole before it works on your servers. Use facts for individual pieces of
+knowledge that matter across many tasks, such as a convention or a lesson
+learned.</p>
+<h2 id="who-sees-facts">Who sees facts<a class="headerlink" href="#who-sees-facts" title="Permanent link">&para;</a></h2>
+<p>Facts are shared by <strong>all users of a tenant</strong>. A fact that one user's
+conversation stored can be recalled in a colleague's conversation in the same
+tenant, even if it was learned in a private conversation. There are no
+private facts. Facts never cross from one tenant to another.</p>
+<p>Personality is different: it is per user, see the table above.</p>
+<h2 id="review-and-correct-facts">Review and correct facts<a class="headerlink" href="#review-and-correct-facts" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>Ask the agent.</strong> <em>"What do you remember about our backups?"</em>, <em>"Show my
+  memory"</em> or <em>"List facts"</em> give an overview.</li>
+<li><strong>Look yourself.</strong> Open <strong>AI &gt; Shares &gt; facts</strong>. The file
+  <code>content/INDEX.md</code> lists every fact with its tags and a one-line summary;
+  each fact is a file <code>content/F-NNN-&lt;name&gt;.md</code>. The share is read-only in
+  the web UI: to change a fact, ask the agent. Facts are not in the Library.</li>
+<li><strong>Correct or remove.</strong> Tell the agent, for example <em>"The backup server is
+  now <code>bkp02</code>; forget <code>bkp01</code>."</em> A wrong fact is worse than no fact, so the
+  agent deletes facts that turn out to be wrong.</li>
+<li><strong>Clean up.</strong> Ask the agent to <em>"lint facts"</em> for a read-only health check
+  (duplicates, broken links, stale facts), or to <em>"consolidate facts"</em> to merge
+  duplicates and retire outdated ones.</li>
+</ul>
+<h2 id="how-long-facts-are-kept-and-where-they-go">How long facts are kept, and where they go<a class="headerlink" href="#how-long-facts-are-kept-and-where-they-go" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>Facts are kept until they are removed.</strong> Nothing deletes them
+  automatically.</li>
+<li><strong>Facts stay on your VM.</strong> They leave it only as part of a request to the AI
+  model, when the agent uses them in a conversation.</li>
+<li><strong>Diagnostic copies.</strong> ARAMIRA.ai keeps the full requests to the AI model,
+  including any facts in them, for two days for troubleshooting. If you use
+  <strong>Report a problem</strong> in a conversation, its requests are kept for one year.</li>
+</ul>
+<h2 id="good-practice">Good practice<a class="headerlink" href="#good-practice" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>No secrets in memory.</strong> Passwords, private keys and API keys never belong
+  in facts. The agent is instructed not to write secrets into shares, but
+  nothing checks the content, so do not ask it to remember one.</li>
+<li><strong>Keep facts about people to what work needs.</strong> Everyone in the tenant can
+  recall them.</li>
+<li><strong>State lessons once, plainly.</strong> <em>"Never do X again, because Y"</em> is a good
+  fact: it prevents the same mistake in a later conversation.</li>
+<li><strong>Procedures go into skills, personality into the soul.</strong> If you tell the
+  agent how to do a whole task step by step, ask it to turn that into a skill.</li>
+</ul>
+<h2 id="under-the-hood">Under the hood<a class="headerlink" href="#under-the-hood" title="Permanent link">&para;</a></h2>
+<p>Facts are managed by the <strong>facts</strong> skill, <code>/AI/Skills/facts/</code> in the Library.
+Administrators can read its <code>SKILL.md</code> and the write rules in
+<code>references/memory-write.md</code>.</p>
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      &copy; ARAMIRA.ai OÜ
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.sections", "navigation.top", "content.code.copy", "search.highlight"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.79ae519e.min.js"></script>
+      
+    
+  <a class="kit-chip" href="../../../index.html">Kit home</a>
+</body>
+</html>

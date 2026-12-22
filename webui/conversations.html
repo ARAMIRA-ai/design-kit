@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Conversations | Product UI kit</title>
+  <link rel="stylesheet" href="../fonts.css">
+  <link rel="stylesheet" href="../tokens.css">
+  <link rel="stylesheet" href="webui.css">
+  <link rel="stylesheet" href="../kit-chrome.css">
+  <script src="../kit-runtime.js" defer></script>
+</head>
+<body>
+  <div class="app">
+    <header class="app-header">
+      <a class="app-brand" href="home.html">
+        <img src="../assets/header-logo-full.svg" alt="LogMan.io">
+        <span>AI Agents</span>
+      </a>
+      <nav>
+        <span>Help</span>
+        <button class="theme-toggle" type="button" data-theme-toggle>Theme</button>
+        <span>default</span>
+        <span>ateska</span>
+      </nav>
+    </header>
+    <aside class="app-sidebar">
+      <a class="active" href="conversations.html">AI</a>
+      <a href="home.html">Mission Control</a>
+      <a href="conversation.html">Open conversation</a>
+    </aside>
+    <main class="app-main">
+      <section class="card table-card">
+        <div class="table-head">
+          <h1>Conversations with AI</h1>
+          <input class="search" type="search" placeholder="Search">
+          <a class="btn" href="conversation.html">New Conversation</a>
+        </div>
+        <table>
+          <thead>
+            <tr><th>Conversation</th><th>Status</th><th>Last activity</th><th>Model</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><a href="conversation.html">Ran 50 harness test tool calls</a></td>
+              <td>Idle</td>
+              <td>22 Dec 2026, 14:12</td>
+              <td>LogMan.io/Mega-2610</td>
+            </tr>
+            <tr>
+              <td><a href="conversation.html">Investigate a UniFi IP address conflict</a></td>
+              <td>Idle</td>
+              <td>21 Dec 2026, 18:04</td>
+              <td>LogMan.io/Mega-2610</td>
+            </tr>
+            <tr>
+              <td><a href="conversation.html">Weekly health check</a></td>
+              <td>Scheduled</td>
+              <td>21 Dec 2026, 07:00</td>
+              <td>LogMan.io/Mega-2610</td>
+            </tr>
+          </tbody>
+        </table>
+        <div class="table-foot"><span>1 – 3 of 3 item(s)</span><span>Page: 1 of 1</span></div>
+      </section>
+    </main>
+  </div>
+  <a class="kit-chip" href="../index.html">Kit home</a>
+  <script>
+    document.querySelector("[data-theme-toggle]").addEventListener("click", function () {
+      const root = document.documentElement;
+      root.dataset.theme = root.dataset.theme === "dark" ? "light" : "dark";
+    });
+  </script>
+</body>
+</html>

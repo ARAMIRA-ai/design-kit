@@ -1,0 +1,1785 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Give ARAMIRA.ai a stable address and a friendly name without changing the VM itself.">
+      
+      
+      
+        <link rel="canonical" href="../../first-run/network-and-names/">
+      
+      
+        <link rel="prev" href="../infrastructure/">
+      
+      
+        <link rel="next" href="../../guide/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.6">
+    
+    <title>Network address and names - ARAMIRA.ai documentation</title>
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.484c7ddc.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/aramira.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ARAMIRA.ai">
+  <meta property="og:title" content="Network address and names - ARAMIRA.ai documentation">
+  <meta property="og:description" content="Give ARAMIRA.ai a stable address and a friendly name without changing the VM itself.">
+  <meta property="og:url" content="../../first-run/network-and-names/">
+  <meta property="og:locale" content="en">
+  <meta property="og:image" content="../../../web/static/img/og-aramira.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="ARAMIRA.ai">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="stylesheet" href="../../../tokens.css">
+<link rel="stylesheet" href="../../../docs-overlay.css">
+<link rel="stylesheet" href="../../../kit-chrome.css">
+<script src="../../../kit-runtime.js" defer></script>
+</head>
+  
+  
+    
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="teal" data-md-color-accent="teal">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#network-address-and-names" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../../../web/en/index.html" title="ARAMIRA.ai documentation" class="md-header__button md-logo" aria-label="ARAMIRA.ai documentation" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            ARAMIRA.ai documentation
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Network address and names
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+    
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../../../web/en/index.html" title="ARAMIRA.ai documentation" class="md-nav__button md-logo" aria-label="ARAMIRA.ai documentation" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    ARAMIRA.ai documentation
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Install
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Install
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../install/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Overview and requirements
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../install/download/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Download the image
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../install/virtualbox/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    VirtualBox
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../install/proxmox/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Proxmox VE
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../install/qemu-kvm/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    QEMU/KVM
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../install/azure/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Microsoft Azure
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    First run
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    First run
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../setup/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Set up ARAMIRA.ai
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ai-admin/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Make a user an administrator
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../first-steps/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    First steps
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../infrastructure/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Describe your infrastructure
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Network address and names
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Network address and names
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#keep-the-vms-own-hostname" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Keep the VM's own hostname
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#make-the-address-stable" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Make the address stable
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#give-aramiraai-a-name" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Give ARAMIRA.ai a name
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#certificates" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Certificates
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#your-dhcp-server-may-register-a-dns-name-for-the-vm" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Your DHCP server may register a DNS name for the VM
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#running-more-than-one-aramiraai-vm" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Running more than one ARAMIRA.ai VM
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#console-access" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Console access
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Console access">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#set-the-tladmin-password-at-the-first-sign-in" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Set the tladmin password at the first sign-in
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#change-the-tladmin-password-later" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Change the tladmin password later
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ssh-access" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        SSH access
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="SSH access">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#use-an-ssh-key-instead-of-the-password-recommended" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Use an SSH key instead of the password (recommended)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#optional-sudo-without-a-password" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Optional: sudo without a password
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Use ARAMIRA.ai
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Use ARAMIRA.ai
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../guide/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Overview
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../guide/conversations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Conversations
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../guide/sandboxes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sandboxes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../guide/shares/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Shares
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../guide/schedules/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Schedules
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../guide/memory/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Memory and facts
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../guide/library/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Library
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Use cases
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Use cases
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../use-cases/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    What you can ask ARAMIRA.ai
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../use-cases/unifi-ip-address-conflict/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Investigate a UniFi IP address conflict
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reference
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Reference
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/network/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Network requirements
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/troubleshooting/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Troubleshooting
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#keep-the-vms-own-hostname" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Keep the VM's own hostname
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#make-the-address-stable" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Make the address stable
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#give-aramiraai-a-name" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Give ARAMIRA.ai a name
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#certificates" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Certificates
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#your-dhcp-server-may-register-a-dns-name-for-the-vm" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Your DHCP server may register a DNS name for the VM
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#running-more-than-one-aramiraai-vm" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Running more than one ARAMIRA.ai VM
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#console-access" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Console access
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Console access">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#set-the-tladmin-password-at-the-first-sign-in" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Set the tladmin password at the first sign-in
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#change-the-tladmin-password-later" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Change the tladmin password later
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ssh-access" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        SSH access
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="SSH access">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#use-an-ssh-key-instead-of-the-password-recommended" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Use an SSH key instead of the password (recommended)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#optional-sudo-without-a-password" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Optional: sudo without a password
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="network-address-and-names">Network address and names<a class="headerlink" href="#network-address-and-names" title="Permanent link">&para;</a></h1>
+<p>Users bookmark ARAMIRA.ai's address, and ARAMIRA.ai records it as its access URL and
+uses it for its certificate. Settle the address, and the name if you want one,
+before you hand it out.</p>
+<h2 id="keep-the-vms-own-hostname">Keep the VM's own hostname<a class="headerlink" href="#keep-the-vms-own-hostname" title="Permanent link">&para;</a></h2>
+<p>Do not change the hostname, the machine ID or the <code>/etc/hosts</code> file inside the
+VM. ARAMIRA.ai's components find each other by that hostname, and its certificate
+is tied to it. Changing it breaks ARAMIRA.ai in ways that are hard to see from
+outside.</p>
+<p>The VM's name in your hypervisor is only a label and can be anything.</p>
+<p>Any name your users should type is set outside the VM, as described below.</p>
+<h2 id="make-the-address-stable">Make the address stable<a class="headerlink" href="#make-the-address-stable" title="Permanent link">&para;</a></h2>
+<p>The VM gets its address by DHCP. A lease can change, for example after a long
+shutdown, and bookmarks then break. Fix it in one of two ways:</p>
+<ul>
+<li><strong>Reserve the address on your DHCP server (recommended).</strong> Bind the VM's MAC
+  address to a fixed IP address. Nothing changes inside the VM. Find the MAC
+  with <code>qm config &lt;vmid&gt; | grep net0</code> on Proxmox VE, in the start script on
+  QEMU/KVM (<code>MAC=</code>), or
+  <code>VBoxManage showvminfo &lt;vm&gt; --machinereadable | grep '^macaddress1='</code> on
+  VirtualBox.</li>
+<li><strong>On Microsoft Azure,</strong> the VM keeps its private address, and the
+  <a href="../../install/azure/">Azure guide</a> gives it a stable DNS name
+  (<code>&lt;label&gt;.&lt;region&gt;.cloudapp.azure.com</code>). Use that name as the access URL.</li>
+<li><strong>For a VirtualBox host-only trial,</strong> take the address out of the dynamic range
+  of VirtualBox's own DHCP server with <code>VBoxManage dhcpserver modify</code>.</li>
+</ul>
+<h2 id="give-aramiraai-a-name">Give ARAMIRA.ai a name<a class="headerlink" href="#give-aramiraai-a-name" title="Permanent link">&para;</a></h2>
+<p>If users should type a name such as <code>aramira.example.com</code> instead of an address,
+create it outside the VM:</p>
+<ul>
+<li><strong>DNS record (recommended).</strong> An <code>A</code> record from the name to the VM's fixed
+  address. A trusted certificate needs this.</li>
+<li><strong>DHCP server.</strong> Many DHCP servers can attach a name to the reservation.</li>
+<li><strong>The client's <code>hosts</code> file.</strong> Enough for a few administrators testing
+  ARAMIRA.ai, but not for users at large.</li>
+</ul>
+<p>Then make ARAMIRA.ai use the name, so that its links and redirects point to it:
+enter it as the <strong>Access URL</strong> in the <a href="../setup/#phase-1-run-the-setup-wizard">setup wizard</a>.
+After setup, the access URL is part of the site configuration, kept in
+ARAMIRA.ai's <strong>Library</strong> in the <code>/Site/</code> folder.</p>
+<p>Check from a user's machine:</p>
+<pre><code class="language-bash">dig +short aramira.example.com
+curl -sS  -o /dev/null -w &quot;http  %{http_code} -&gt; %{redirect_url}\n&quot; http://aramira.example.com/
+curl -skS -o /dev/null -w &quot;https %{http_code}\n&quot;                   https://aramira.example.com/
+</code></pre>
+<p>If <code>https://</code> redirects to a name that does not resolve, the access URL still
+holds an old value. Set it to the current name or address.</p>
+<h2 id="certificates">Certificates<a class="headerlink" href="#certificates" title="Permanent link">&para;</a></h2>
+<p>Out of the box ARAMIRA.ai uses a self-signed certificate, so browsers warn when
+users open it. A certificate that browsers accept needs a DNS name that matches
+the certificate and that the users' machines can resolve.</p>
+<p>The certificate settings are also kept in the Library, in the <code>/Site/</code> folder.</p>
+<h2 id="your-dhcp-server-may-register-a-dns-name-for-the-vm">Your DHCP server may register a DNS name for the VM<a class="headerlink" href="#your-dhcp-server-may-register-a-dns-name-for-the-vm" title="Permanent link">&para;</a></h2>
+<p>Many DHCP servers, including those in typical office routers, publish the
+hostname a machine announces as a DNS name. ARAMIRA.ai announces its built-in
+hostname, so it may take over that name on your network, even if another machine
+used it before.</p>
+<p>Check with <code>dig +short &lt;hostname&gt;.&lt;your-domain&gt;</code> before and after the first
+boot. To stop the VM announcing its hostname, sign in to the VM console (see
+<a href="#console-access">Console access</a>) and edit the network configuration:</p>
+<pre><code class="language-bash">grep -l dhcp4 /etc/netplan/*.yaml                         # find the file
+sudo cp /etc/netplan/&lt;file&gt;.yaml /etc/netplan/&lt;file&gt;.yaml.bak
+sudoedit /etc/netplan/&lt;file&gt;.yaml
+</code></pre>
+<p>Add the <code>dhcp4-overrides</code> block under the interface the file already defines:</p>
+<pre><code class="language-yaml">network:
+  version: 2
+  renderer: networkd
+  ethernets:
+    primary:                      # keep the interface name already in your file
+      match:
+        name: &quot;en*&quot;
+      dhcp4: true
+      dhcp-identifier: mac
+      dhcp4-overrides:
+        send-hostname: false      # do not announce the hostname
+        use-hostname: false       # ignore a hostname sent by the server
+</code></pre>
+<pre><code class="language-bash">sudo netplan try        # applies the change, rolls back unless you confirm
+</code></pre>
+<p>Indentation matters in YAML: <code>dhcp4-overrides</code> sits under the interface, and its
+two keys two spaces deeper. This only changes what the VM announces; its
+hostname stays the same.</p>
+<h2 id="running-more-than-one-aramiraai-vm">Running more than one ARAMIRA.ai VM<a class="headerlink" href="#running-more-than-one-aramiraai-vm" title="Permanent link">&para;</a></h2>
+<p>Every VM created from the same image starts with the same hostname, machine ID
+and SSH host keys. On one network, two of them announce the same name and look
+like the same machine.</p>
+<p>Run one ARAMIRA.ai VM per network. If you need more than one, contact us before
+you deploy the second.</p>
+<h2 id="console-access">Console access<a class="headerlink" href="#console-access" title="Permanent link">&para;</a></h2>
+<p>The VM's console is always available through your platform: the VM window in
+VirtualBox, <strong>Console</strong> in the Proxmox VE web interface, the serial console
+socket on QEMU/KVM (<code>nc -U serial.sock</code>), or <strong>Serial console</strong> in the Azure
+portal.</p>
+<p>You sign in to the console as <strong><code>tladmin</code></strong>, the operating system's
+administrator account. Keep its password safe: it gives full administrative
+access to the VM. You do not need this account for normal use of ARAMIRA.ai.</p>
+<h3 id="set-the-tladmin-password-at-the-first-sign-in">Set the tladmin password at the first sign-in<a class="headerlink" href="#set-the-tladmin-password-at-the-first-sign-in" title="Permanent link">&para;</a></h3>
+<p><code>tladmin</code> has no password when the VM is new. The first time you sign in, the
+console asks you to choose one:</p>
+<ol>
+<li>At the <code>login:</code> prompt, type <code>tladmin</code> and press Enter.</li>
+<li>When asked for a <strong>New password</strong>, type the password you want. Nothing
+   appears on the screen while you type; this is normal.</li>
+<li>Type the same password again when asked to <strong>Retype new password</strong>.</li>
+</ol>
+<p>You are then signed in. From now on, sign in with <code>tladmin</code> and this password.</p>
+<p>The usual Ubuntu password rules apply; ARAMIRA.ai adds none of its own.
+SSH is off on a new VM, so until you <a href="#ssh-access">turn it on</a>, <code>tladmin</code> can
+only sign in on the console.</p>
+<h3 id="change-the-tladmin-password-later">Change the tladmin password later<a class="headerlink" href="#change-the-tladmin-password-later" title="Permanent link">&para;</a></h3>
+<p>Sign in on the console (or over SSH) as <code>tladmin</code> and run:</p>
+<pre><code class="language-bash">passwd
+</code></pre>
+<p>Enter the current password, then the new one twice.</p>
+<p><code>tladmin</code> is not the same account as <code>admin</code>, the ARAMIRA.ai administrator you
+create in the <a href="../setup/">setup wizard</a>. The two accounts and their passwords are
+independent: changing one does not change the other.</p>
+<h2 id="ssh-access">SSH access<a class="headerlink" href="#ssh-access" title="Permanent link">&para;</a></h2>
+<p>SSH is off by default. To use it, sign in on the console as <code>tladmin</code> (see
+<a href="#console-access">Console access</a>) and turn it on.</p>
+<p><strong>Until the next restart of the VM:</strong></p>
+<pre><code class="language-bash">sudo systemctl start ssh.service
+</code></pre>
+<p><strong>Permanently, so SSH also starts after every restart:</strong></p>
+<pre><code class="language-bash">sudo systemctl enable --now ssh.service
+</code></pre>
+<p>Check that it runs:</p>
+<pre><code class="language-bash">systemctl status ssh.service
+</code></pre>
+<p>Then connect from your computer with <code>ssh tladmin@&lt;address&gt;</code> and the <code>tladmin</code>
+password. Make sure port 22 is open between your computer and the VM (on
+Azure, add it to the VM's network security group, limited to your own IP).</p>
+<p><strong>To turn SSH off again:</strong></p>
+<pre><code class="language-bash">sudo systemctl disable --now ssh.service ssh.socket
+</code></pre>
+<h3 id="use-an-ssh-key-instead-of-the-password-recommended">Use an SSH key instead of the password (recommended)<a class="headerlink" href="#use-an-ssh-key-instead-of-the-password-recommended" title="Permanent link">&para;</a></h3>
+<p>A key is much harder to guess or steal than a password. Once your key works,
+turn off password sign-in over SSH, so that nobody can try to guess the
+<code>tladmin</code> password over the network. The console still accepts the password.</p>
+<p><strong>1. Create a key on your computer</strong> (skip this if you already have one in
+<code>~/.ssh/id_ed25519.pub</code>). This works in a terminal on Linux and macOS and in
+PowerShell on Windows:</p>
+<pre><code class="language-bash">ssh-keygen -t ed25519
+</code></pre>
+<p>Press Enter to accept the default file, and choose a passphrase to protect the
+key.</p>
+<p><strong>2. Copy the public key to the VM.</strong> On Linux and macOS:</p>
+<pre><code class="language-bash">ssh-copy-id tladmin@&lt;address&gt;
+</code></pre>
+<p>On Windows (PowerShell):</p>
+<pre><code class="language-powershell">type $env:USERPROFILE\.ssh\id_ed25519.pub | ssh tladmin@&lt;address&gt; &quot;install -d -m 0700 ~/.ssh &amp;&amp; cat &gt;&gt; ~/.ssh/authorized_keys &amp;&amp; chmod 0600 ~/.ssh/authorized_keys&quot;
+</code></pre>
+<p>Both ask for the <code>tladmin</code> password one last time.</p>
+<p><strong>3. Check that the key works.</strong> Open a new terminal and run
+<code>ssh tladmin@&lt;address&gt;</code>. You should get in without the <code>tladmin</code> password (you
+may be asked for your key's passphrase). Keep this session open until step 4
+is done, so you cannot lock yourself out.</p>
+<p><strong>4. Turn off password sign-in over SSH.</strong> On the VM:</p>
+<pre><code class="language-bash">printf 'PasswordAuthentication no\nKbdInteractiveAuthentication no\n' | sudo tee /etc/ssh/sshd_config.d/10-key-only.conf
+sudo sshd -t &amp;&amp; sudo systemctl reload ssh.service
+</code></pre>
+<p><code>sshd -t</code> checks the configuration first; the reload only runs if it is valid.
+From a third terminal, confirm that <code>ssh tladmin@&lt;address&gt;</code> still works with
+your key.</p>
+<p>To allow passwords again, delete the file and reload:</p>
+<pre><code class="language-bash">sudo rm /etc/ssh/sshd_config.d/10-key-only.conf
+sudo systemctl reload ssh.service
+</code></pre>
+<h3 id="optional-sudo-without-a-password">Optional: sudo without a password<a class="headerlink" href="#optional-sudo-without-a-password" title="Permanent link">&para;</a></h3>
+<p>By default <code>sudo</code> asks for the <code>tladmin</code> password. If you administer the VM
+often, especially over SSH with a key, you can let <code>tladmin</code> use <code>sudo</code> without
+it:</p>
+<pre><code class="language-bash">echo 'tladmin ALL=(ALL) NOPASSWD: ALL' | sudo tee /etc/sudoers.d/tladmin &amp;&amp; sudo chmod 440 /etc/sudoers.d/tladmin
+sudo visudo -cf /etc/sudoers.d/tladmin      # must print: parsed OK
+</code></pre>
+<blockquote>
+<p><strong>Warning:</strong> anyone who gets into the <code>tladmin</code> account then has full control
+of the VM without knowing any password. Do this only together with
+<a href="#use-an-ssh-key-instead-of-the-password-recommended">key-only SSH</a>, and keep
+your SSH key protected with a passphrase.</p>
+</blockquote>
+<p>To undo it:</p>
+<pre><code class="language-bash">sudo rm /etc/sudoers.d/tladmin
+</code></pre>
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      &copy; ARAMIRA.ai OÜ
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.sections", "navigation.top", "content.code.copy", "search.highlight"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.79ae519e.min.js"></script>
+      
+    
+  <a class="kit-chip" href="../../../index.html">Kit home</a>
+</body>
+</html>

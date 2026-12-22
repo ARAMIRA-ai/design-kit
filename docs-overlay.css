@@ -1,0 +1,38 @@
+/* Map the shared designer tokens onto MkDocs Material.
+   Layout stays Material's; only colour, type and a few spacing values move. */
+
+:root,
+[data-md-color-scheme="default"] {
+  --md-text-font: var(--font);
+  --md-code-font: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  --md-primary-fg-color: var(--accent-ink);
+  --md-primary-fg-color--light: var(--accent);
+  --md-primary-fg-color--dark: var(--accent-dark);
+  --md-primary-bg-color: var(--white);
+  --md-accent-fg-color: var(--accent-ink);
+  --md-accent-fg-color--transparent: color-mix(in srgb, var(--accent) 18%, transparent);
+
+  --md-default-bg-color: var(--page);
+  --md-default-fg-color: var(--ink-strong);
+  --md-default-fg-color--light: var(--ink);
+  --md-typeset-color: var(--ink);
+  --md-typeset-a-color: var(--accent-ink);
+  --md-typeset-table-color: var(--line);
+  --md-code-bg-color: var(--sunken);
+  --md-footer-bg-color: var(--ink-strong);
+  --md-footer-bg-color--dark: var(--accent-dark);
+}
+
+.md-typeset {
+  font-size: var(--docs-text-size);
+  line-height: var(--docs-leading);
+}
+
+.md-main__inner {
+  padding-top: var(--docs-content-pad);
+}
+
+.md-header {
+  background: var(--accent-ink);
+}

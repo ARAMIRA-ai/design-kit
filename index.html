@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ARAMIRA.ai design kit</title>
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="kit.css">
+  <script src="kit-runtime.js" defer></script>
+</head>
+<body>
+  <main class="kit-wrap">
+    <header class="kit-hero">
+      <span class="kit-kicker">Static designer kit</span>
+      <h1>Colour, spacing and type variants</h1>
+      <p>This kit freezes the current layouts of the product UI, the ARAMIRA.ai website and the documentation. Change <code>tokens.css</code> — or try values on the token page — to explore variants without redrawing the screens.</p>
+    </header>
+
+    <section class="kit-note">
+      <strong>What to change:</strong> colours, font families, type sizes, spacing and radii.
+      <strong>What to leave:</strong> page structure, navigation model, card order and the overall composition.
+      The website hero art is an SVG with teal baked in, so a new accent will not recolour that drawing until the art is regenerated.
+    </section>
+
+    <div class="kit-grid">
+      <a class="kit-card" href="tokens.html">
+        <span class="kit-kicker">Start here</span>
+        <h2>Tokens</h2>
+        <p>Live editor, palette, type ramp and spacing scale.</p>
+      </a>
+      <a class="kit-card" href="webui/home.html">
+        <span class="kit-kicker">Product UI</span>
+        <h2>Mission Control</h2>
+        <p>Home, conversation list and a conversation with tool results.</p>
+      </a>
+      <a class="kit-card" href="web/en/index.html">
+        <span class="kit-kicker">Website</span>
+        <h2>aramira.ai</h2>
+        <p>Marketing home and How it works, using the real site CSS.</p>
+      </a>
+      <a class="kit-card" href="docs/index.html">
+        <span class="kit-kicker">Documentation</span>
+        <h2>Docs</h2>
+        <p>Docs home and the setup guide, using the Material layout.</p>
+      </a>
+    </div>
+
+    <section class="kit-note">
+      Open this folder through a local server if fonts fail to load from <code>file://</code>:
+      <code>python3 -m http.server 4173</code>, then visit <code>http://127.0.0.1:4173/</code>.
+    </section>
+  </main>
+</body>
+</html>

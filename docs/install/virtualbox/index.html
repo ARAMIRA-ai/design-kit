@@ -1,0 +1,1982 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Create and start the ARAMIRA.ai virtual machine on Oracle VirtualBox on Windows, macOS or Linux.">
+      
+      
+      
+        <link rel="canonical" href="../../install/virtualbox/">
+      
+      
+        <link rel="prev" href="../download/">
+      
+      
+        <link rel="next" href="../proxmox/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.6">
+    
+    <title>Run ARAMIRA.ai on VirtualBox - ARAMIRA.ai documentation</title>
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.484c7ddc.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/aramira.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ARAMIRA.ai">
+  <meta property="og:title" content="Run ARAMIRA.ai on VirtualBox - ARAMIRA.ai documentation">
+  <meta property="og:description" content="Create and start the ARAMIRA.ai virtual machine on Oracle VirtualBox on Windows, macOS or Linux.">
+  <meta property="og:url" content="../../install/virtualbox/">
+  <meta property="og:locale" content="en">
+  <meta property="og:image" content="../../../web/static/img/og-aramira.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="ARAMIRA.ai">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="stylesheet" href="../../../tokens.css">
+<link rel="stylesheet" href="../../../docs-overlay.css">
+<link rel="stylesheet" href="../../../kit-chrome.css">
+<script src="../../../kit-runtime.js" defer></script>
+</head>
+  
+  
+    
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="teal" data-md-color-accent="teal">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#run-aramiraai-on-virtualbox" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../../../web/en/index.html" title="ARAMIRA.ai documentation" class="md-header__button md-logo" aria-label="ARAMIRA.ai documentation" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            ARAMIRA.ai documentation
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Run ARAMIRA.ai on VirtualBox
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+    
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../../../web/en/index.html" title="ARAMIRA.ai documentation" class="md-nav__button md-logo" aria-label="ARAMIRA.ai documentation" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    ARAMIRA.ai documentation
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Install
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Install
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Overview and requirements
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../download/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Download the image
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    VirtualBox
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    VirtualBox
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#before-you-start" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Before you start
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#create-the-vm-in-the-virtualbox-window" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Create the VM in the VirtualBox window
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Create the VM in the VirtualBox window">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-copy-the-image-to-virtualboxs-own-format-recommended" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Copy the image to VirtualBox's own format (recommended)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2-create-the-vm" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Create the VM
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3-check-the-settings" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Check the settings
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4-start-it" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Start it
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#choose-the-network-setup" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Choose the network setup
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Choose the network setup">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#bridged-for-users-on-your-network-recommended" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Bridged: for users on your network (recommended)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#host-only-for-a-private-trial-on-the-host-itself" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Host-only: for a private trial on the host itself
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#find-the-vms-address" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Find the VM's address
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#set-up-aramiraai" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Set up ARAMIRA.ai
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#everyday-operations" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Everyday operations
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#create-the-vm-on-the-command-line" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Create the VM on the command line
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Create the VM on the command line">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#linux-host-preparation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Linux host preparation
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#choose-your-values" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Choose your values
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#convert-the-image-and-create-the-vm" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Convert the image and create the VM
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#network" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Network
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#start-and-read-the-console" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Start and read the console
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#everyday-commands" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Everyday commands
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#remote-console-without-a-desktop" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Remote console without a desktop
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../proxmox/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Proxmox VE
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../qemu-kvm/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    QEMU/KVM
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../azure/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Microsoft Azure
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    First run
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    First run
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../first-run/setup/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Set up ARAMIRA.ai
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../first-run/ai-admin/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Make a user an administrator
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../first-run/first-steps/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    First steps
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../first-run/infrastructure/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Describe your infrastructure
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../first-run/network-and-names/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Network address and names
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Use ARAMIRA.ai
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Use ARAMIRA.ai
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../guide/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Overview
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../guide/conversations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Conversations
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../guide/sandboxes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sandboxes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../guide/shares/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Shares
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../guide/schedules/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Schedules
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../guide/memory/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Memory and facts
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../guide/library/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Library
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Use cases
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Use cases
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../use-cases/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    What you can ask ARAMIRA.ai
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../use-cases/unifi-ip-address-conflict/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Investigate a UniFi IP address conflict
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reference
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Reference
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/network/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Network requirements
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/troubleshooting/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Troubleshooting
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#before-you-start" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Before you start
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#create-the-vm-in-the-virtualbox-window" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Create the VM in the VirtualBox window
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Create the VM in the VirtualBox window">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-copy-the-image-to-virtualboxs-own-format-recommended" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Copy the image to VirtualBox's own format (recommended)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2-create-the-vm" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Create the VM
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3-check-the-settings" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Check the settings
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4-start-it" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Start it
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#choose-the-network-setup" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Choose the network setup
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Choose the network setup">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#bridged-for-users-on-your-network-recommended" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Bridged: for users on your network (recommended)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#host-only-for-a-private-trial-on-the-host-itself" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Host-only: for a private trial on the host itself
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#find-the-vms-address" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Find the VM's address
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#set-up-aramiraai" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Set up ARAMIRA.ai
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#everyday-operations" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Everyday operations
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#create-the-vm-on-the-command-line" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Create the VM on the command line
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Create the VM on the command line">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#linux-host-preparation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Linux host preparation
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#choose-your-values" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Choose your values
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#convert-the-image-and-create-the-vm" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Convert the image and create the VM
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#network" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Network
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#start-and-read-the-console" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Start and read the console
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#everyday-commands" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Everyday commands
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#remote-console-without-a-desktop" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Remote console without a desktop
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="run-aramiraai-on-virtualbox">Run ARAMIRA.ai on VirtualBox<a class="headerlink" href="#run-aramiraai-on-virtualbox" title="Permanent link">&para;</a></h1>
+<p>VirtualBox runs on Windows, macOS (Intel) and Linux. This guide shows two ways
+to create the ARAMIRA.ai VM:</p>
+<ul>
+<li><strong><a href="#create-the-vm-in-the-virtualbox-window">With the VirtualBox window</a></strong>, on
+  any desktop. Start here if you are not sure.</li>
+<li><strong><a href="#create-the-vm-on-the-command-line">With <code>VBoxManage</code> on the command line</a></strong>,
+  for servers without a desktop and for scripted installs.</li>
+</ul>
+<p>Both create the same VM. The steps after it, finding the address and setting
+ARAMIRA.ai up, are the same.</p>
+<h2 id="before-you-start">Before you start<a class="headerlink" href="#before-you-start" title="Permanent link">&para;</a></h2>
+<ul>
+<li>An x86-64 host. Macs with Apple silicon cannot run ARAMIRA.ai at this moment.</li>
+<li>VirtualBox 7 installed from <a href="https://www.virtualbox.org/wiki/Downloads">virtualbox.org</a>.</li>
+<li>The image downloaded and its checksum checked. See
+  <a href="../download/">Download the image</a>.</li>
+<li>On <strong>Windows</strong>, Hyper-V should be off. When Hyper-V, WSL 2 or Windows
+  "Virtual Machine Platform" is enabled, VirtualBox runs much slower and may
+  hide the AVX instructions ARAMIRA.ai needs. See
+  <a href="../../reference/troubleshooting/#virtualbox">Troubleshooting</a>.</li>
+</ul>
+<h2 id="create-the-vm-in-the-virtualbox-window">Create the VM in the VirtualBox window<a class="headerlink" href="#create-the-vm-in-the-virtualbox-window" title="Permanent link">&para;</a></h2>
+<p>Menu names below are from VirtualBox 7. Older versions use similar names.</p>
+<h3 id="1-copy-the-image-to-virtualboxs-own-format-recommended">1. Copy the image to VirtualBox's own format (recommended)<a class="headerlink" href="#1-copy-the-image-to-virtualboxs-own-format-recommended" title="Permanent link">&para;</a></h3>
+<p>VirtualBox can run the <code>.vhd</code> file directly, but then the downloaded file
+becomes the VM's disk and changes as soon as the VM starts. A copy in
+VirtualBox's own VDI format keeps the download as a clean original and lets you
+take snapshots. It needs another 62 GiB of free space.</p>
+<ol>
+<li>Open <strong>File &gt; Tools &gt; Media</strong> (Virtual Media Manager).</li>
+<li>Click <strong>Add</strong> and select <code>aramira.vhd</code>.</li>
+<li>Select it in the list and click <strong>Copy</strong>.</li>
+<li>Choose <strong>VDI (VirtualBox Disk Image)</strong>, keep <strong>Pre-allocated Full Size</strong>
+   unchecked, name the copy <code>aramira.vdi</code>, and click <strong>Copy</strong>.</li>
+</ol>
+<p>If disk space is tight, skip this and use <code>aramira.vhd</code> itself in the next step.</p>
+<h3 id="2-create-the-vm">2. Create the VM<a class="headerlink" href="#2-create-the-vm" title="Permanent link">&para;</a></h3>
+<ol>
+<li>Click <strong>New</strong>.</li>
+<li><strong>Name:</strong> <code>ARAMIRA.ai</code> (any name works; it is only VirtualBox's label).
+   <strong>Type:</strong> Linux. <strong>Version:</strong> Ubuntu (64-bit). Leave <strong>ISO Image</strong> empty.</li>
+<li><strong>Hardware:</strong> at least 4096 MB of memory and 2 processors; 8192 MB and 4
+   processors recommended. Leave <strong>Enable EFI</strong> unchecked.</li>
+<li><strong>Hard Disk:</strong> choose <strong>Use an Existing Virtual Hard Disk File</strong>, click the
+   folder icon, and pick <code>aramira.vdi</code> (or <code>aramira.vhd</code>).</li>
+<li>Click <strong>Finish</strong>.</li>
+</ol>
+<h3 id="3-check-the-settings">3. Check the settings<a class="headerlink" href="#3-check-the-settings" title="Permanent link">&para;</a></h3>
+<p>Select the VM and open <strong>Settings</strong>:</p>
+<ol>
+<li><strong>System &gt; Motherboard:</strong> <strong>Enable EFI</strong> must be unchecked. With EFI the VM
+   does not boot.</li>
+<li><strong>Audio:</strong> uncheck <strong>Enable Audio</strong>. <strong>USB:</strong> uncheck <strong>Enable USB
+   Controller</strong>. ARAMIRA.ai uses neither.</li>
+<li><strong>Network &gt; Adapter 1:</strong> choose the network setup, as described in
+   <a href="#choose-the-network-setup">Choose the network setup</a> below. Under
+   <strong>Advanced</strong>, set <strong>Adapter Type</strong> to <strong>Paravirtualized Network
+   (virtio-net)</strong>.</li>
+</ol>
+<h3 id="4-start-it">4. Start it<a class="headerlink" href="#4-start-it" title="Permanent link">&para;</a></h3>
+<p>Select the VM and click <strong>Start</strong>. A console window opens. Continue with
+<a href="#find-the-vms-address">Find the VM's address</a>.</p>
+<h2 id="choose-the-network-setup">Choose the network setup<a class="headerlink" href="#choose-the-network-setup" title="Permanent link">&para;</a></h2>
+<p>Pick one of the two setups. Change network settings only while the VM is
+powered off.</p>
+<h3 id="bridged-for-users-on-your-network-recommended">Bridged: for users on your network (recommended)<a class="headerlink" href="#bridged-for-users-on-your-network-recommended" title="Permanent link">&para;</a></h3>
+<p>The VM gets an address from your network, like any other computer, and everyone
+on that network can open ARAMIRA.ai in a browser.</p>
+<p>In <strong>Settings &gt; Network &gt; Adapter 1</strong>, set <strong>Attached to</strong> to <strong>Bridged Adapter</strong>
+and <strong>Name</strong> to the host's network adapter that is connected to your users'
+network. Prefer a wired adapter: bridging over Wi-Fi does not work with some
+drivers.</p>
+<h3 id="host-only-for-a-private-trial-on-the-host-itself">Host-only: for a private trial on the host itself<a class="headerlink" href="#host-only-for-a-private-trial-on-the-host-itself" title="Permanent link">&para;</a></h3>
+<p>Only the computer running VirtualBox can open ARAMIRA.ai. Use this to try ARAMIRA.ai
+before exposing it to your network.</p>
+<p>A host-only network has no internet access, and ARAMIRA.ai needs it, so this setup
+uses two adapters. Keep this order:</p>
+<ol>
+<li><strong>Adapter 1:</strong> <strong>Attached to</strong> <strong>NAT</strong>. This gives the VM internet access.</li>
+<li><strong>Adapter 2:</strong> check <strong>Enable Network Adapter</strong>, <strong>Attached to</strong>
+   <strong>Host-only Adapter</strong>, and pick the host-only network (usually
+   <code>vboxnet0</code> or "VirtualBox Host-Only Ethernet Adapter"). This is how your
+   browser reaches ARAMIRA.ai. If none exists, create one in <strong>File &gt; Tools &gt;
+   Network Manager</strong>.</li>
+</ol>
+<p>Set the <strong>Adapter Type</strong> of both to <strong>Paravirtualized Network (virtio-net)</strong>.</p>
+<h2 id="find-the-vms-address">Find the VM's address<a class="headerlink" href="#find-the-vms-address" title="Permanent link">&para;</a></h2>
+<p>The first boot takes several minutes: ARAMIRA.ai downloads its components and
+prepares its database. When it is up, the console shows a short banner above
+the login prompt:</p>
+<pre><code>  Hostname: &lt;hostname&gt;
+  IPv4: &lt;address&gt;
+  IPv6: &lt;link-local address&gt;
+
+&lt;hostname&gt; login: _
+</code></pre>
+<ul>
+<li><strong>Bridged:</strong> the <code>IPv4</code> line is the address to open in a browser.</li>
+<li><strong>Host-only:</strong> the <code>IPv4</code> line may show <code>10.0.2.15</code>, the NAT address, which
+  no browser can use. Use the host-only address instead, usually
+  <code>192.168.56.101</code>. To see it, sign in on the console as <code>tladmin</code> (see
+  <a href="../../first-run/network-and-names/#console-access">Console access</a>) and run
+  <code>ip -br addr</code>.</li>
+</ul>
+<p>You can also look up the VM's MAC address (shown in <strong>Settings &gt; Network &gt;
+Advanced</strong>) in your router's or DHCP server's list of devices.</p>
+<h2 id="set-up-aramiraai">Set up ARAMIRA.ai<a class="headerlink" href="#set-up-aramiraai" title="Permanent link">&para;</a></h2>
+<p>Open the address in a browser and continue with
+<a href="../../first-run/setup/">Set up ARAMIRA.ai</a>.</p>
+<p>Before you give the address to users, make it permanent. See
+<a href="../../first-run/network-and-names/">Network address and names</a>.</p>
+<h2 id="everyday-operations">Everyday operations<a class="headerlink" href="#everyday-operations" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>Shut down cleanly:</strong> right-click the VM, <strong>Stop &gt; ACPI Shutdown</strong>, and wait
+  until it shows <strong>Powered Off</strong>. Never use <strong>Power Off</strong>: it is like pulling
+  the power cable and can damage ARAMIRA.ai's data.</li>
+<li><strong>Snapshots</strong> (VDI disk only): select the VM, open <strong>Snapshots</strong>, click
+  <strong>Take</strong>. Take one before an upgrade.</li>
+<li><strong>Keep the host awake.</strong> If the host is a desktop or laptop, stop it from
+  going to sleep while ARAMIRA.ai runs, or ARAMIRA.ai sleeps with it.</li>
+</ul>
+<h2 id="create-the-vm-on-the-command-line">Create the VM on the command line<a class="headerlink" href="#create-the-vm-on-the-command-line" title="Permanent link">&para;</a></h2>
+<p>These commands use <code>VBoxManage</code>, which comes with VirtualBox. They are written
+for a Linux or macOS shell. On Windows, <code>VBoxManage.exe</code> is in
+<code>C:\Program Files\Oracle\VirtualBox\</code>; adjust the variable syntax for
+PowerShell, or use the VirtualBox window instead.</p>
+<h3 id="linux-host-preparation">Linux host preparation<a class="headerlink" href="#linux-host-preparation" title="Permanent link">&para;</a></h3>
+<p>On Linux, your user must be in the <code>vboxusers</code> group and the VirtualBox kernel
+driver must be loaded:</p>
+<pre><code class="language-bash">id -nG | tr ' ' '\n' | grep -x vboxusers
+ls -l /dev/vboxdrv
+</code></pre>
+<p>If <code>/dev/vboxdrv</code> is missing, install the driver for your distribution (on
+Debian and Ubuntu the <code>virtualbox-dkms</code> package; on openSUSE
+<code>virtualbox-kmp-default</code> matching the running kernel), then run
+<code>sudo systemctl enable --now vboxdrv</code>, or <code>sudo /sbin/vboxconfig</code> where your
+distribution ships that script instead. You need root only for this. Creating
+and running VMs does not.</p>
+<h3 id="choose-your-values">Choose your values<a class="headerlink" href="#choose-your-values" title="Permanent link">&para;</a></h3>
+<pre><code class="language-bash">VMNAME=aramira                 # the VM's name in VirtualBox (any name you like)
+DIR=~/aramira                  # the folder that holds aramira.vhd
+IFACE=enp2s0                   # the host network adapter to bridge onto
+</code></pre>
+<h3 id="convert-the-image-and-create-the-vm">Convert the image and create the VM<a class="headerlink" href="#convert-the-image-and-create-the-vm" title="Permanent link">&para;</a></h3>
+<pre><code class="language-bash">VBoxManage clonemedium disk &quot;$DIR/aramira.vhd&quot; &quot;$DIR/aramira.vdi&quot; --format VDI
+
+VBoxManage createvm --name &quot;$VMNAME&quot; --ostype Ubuntu_64 --register
+VBoxManage modifyvm &quot;$VMNAME&quot; \
+  --memory 8192 --cpus 4 \
+  --firmware bios \
+  --ioapic on --rtcuseutc on \
+  --audio-enabled off --usb-ohci off --usb-ehci off --usb-xhci off --vram 16 \
+  --boot1 disk --boot2 none --boot3 none --boot4 none
+VBoxManage storagectl &quot;$VMNAME&quot; --name SATA --add sata --controller IntelAhci \
+  --portcount 2 --bootable on
+VBoxManage storageattach &quot;$VMNAME&quot; --storagectl SATA --port 0 --device 0 \
+  --type hdd --medium &quot;$DIR/aramira.vdi&quot;
+</code></pre>
+<p><code>--firmware bios</code> is required. The minimum is <code>--memory 4096 --cpus 2</code>.</p>
+<h3 id="network">Network<a class="headerlink" href="#network" title="Permanent link">&para;</a></h3>
+<p>Bridged (choose <code>$IFACE</code> by its address, from the list):</p>
+<pre><code class="language-bash">VBoxManage list bridgedifs | grep -E &quot;^(Name|Status|IPAddress):&quot;
+VBoxManage modifyvm &quot;$VMNAME&quot; --nic1 bridged --bridgeadapter1 &quot;$IFACE&quot; --nictype1 virtio
+</code></pre>
+<p>Or host-only, with NAT first for internet access:</p>
+<pre><code class="language-bash">VBoxManage list hostonlyifs          # usually vboxnet0
+VBoxManage hostonlyif create         # only if the list above is empty
+VBoxManage modifyvm &quot;$VMNAME&quot; \
+  --nic1 nat --nictype1 virtio \
+  --nic2 hostonly --hostonlyadapter2 vboxnet0 --nictype2 virtio
+</code></pre>
+<h3 id="start-and-read-the-console">Start and read the console<a class="headerlink" href="#start-and-read-the-console" title="Permanent link">&para;</a></h3>
+<pre><code class="language-bash">VBoxManage startvm &quot;$VMNAME&quot; --type headless
+VBoxManage controlvm &quot;$VMNAME&quot; screenshotpng /tmp/aramira-console.png
+</code></pre>
+<p>Open the screenshot to read the address banner, as described in
+<a href="#find-the-vms-address">Find the VM's address</a>.</p>
+<h3 id="everyday-commands">Everyday commands<a class="headerlink" href="#everyday-commands" title="Permanent link">&para;</a></h3>
+<pre><code class="language-bash">VBoxManage list runningvms
+VBoxManage controlvm &quot;$VMNAME&quot; acpipowerbutton     # clean shutdown
+until VBoxManage showvminfo &quot;$VMNAME&quot; --machinereadable | grep -q '^VMState=&quot;poweroff&quot;'; do sleep 3; done
+VBoxManage startvm &quot;$VMNAME&quot; --type headless
+VBoxManage snapshot &quot;$VMNAME&quot; take &quot;before-upgrade&quot;
+</code></pre>
+<p>To start ARAMIRA.ai when the host boots, enable the VirtualBox autostart service on
+the host and run
+<code>VBoxManage modifyvm "$VMNAME" --autostart-enabled on --autostart-delay 30</code>.</p>
+<h3 id="remote-console-without-a-desktop">Remote console without a desktop<a class="headerlink" href="#remote-console-without-a-desktop" title="Permanent link">&para;</a></h3>
+<p>With the Oracle VirtualBox Extension Pack installed, the VM's console is
+available over the Remote Desktop Protocol:</p>
+<pre><code class="language-bash">VBoxManage modifyvm &quot;$VMNAME&quot; --vrde on --vrdeport 3389
+</code></pre>
+<p>Connect any RDP client to the host on port 3389. The port is unauthenticated by
+default, so open it only on a trusted network or through an SSH tunnel.</p>
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      &copy; ARAMIRA.ai OÜ
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.sections", "navigation.top", "content.code.copy", "search.highlight"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.79ae519e.min.js"></script>
+      
+    
+  <a class="kit-chip" href="../../../index.html">Kit home</a>
+</body>
+</html>

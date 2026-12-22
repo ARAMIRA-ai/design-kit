@@ -1,0 +1,45 @@
+/* ARAMIRA.ai palette. Same design system as the TeskaLabs sites this generator
+   came from (tlweb): same type, spacing and components. Only these tokens differ.
+
+   THREE ACCENTS, and they are not interchangeable:
+     --accent      the bright signature teal. GRAPHICS ONLY: rules, bars, dots,
+                   icon chips, the hero art. Too light for small text.
+     --accent-ink  the same hue darkened until it is safe as TEXT and as a fill
+                   behind white text. Headings, eyebrows, labels, links, the
+                   primary button.
+     --accent-dark one step darker again: the button's hover state. */
+:root {
+  --accent: #14a38f;
+  --accent-dark: #064a42;
+  --accent-ink: #0a6a5e;
+
+  --page: #f4f8f8;
+  --surface: #ffffff;
+  --surface-2: #f7fbfb;
+  --sunken: #e6f0ef;
+  --hero-ground: #ecf5f4;
+  --band-ground: #ffffff;
+
+  --line: #d4e5e3;
+  --line-strong: #bcd6d3;
+  --line-soft: rgba(6, 40, 38, .09);
+
+  --ink: #4a5c5b;
+  --ink-strong: #072624;
+
+  /* The one non-accent hue: a value that is a CEILING rather than a feature. */
+  --signal: #d14a0f;
+  --signal-ink: #ba480f;
+  --signal-wash: rgba(209, 74, 15, .10);
+
+  --glow: rgba(20, 163, 143, .20);
+  --glow-mid: rgba(20, 163, 143, .07);
+  --grad-top: #ffffff;
+  --grad-mid: #f2faf9;
+  --grad-bottom: #dcefec;
+
+  /* Hero / CTA backdrop: low-poly ridge under a node net, no rook (the rook is
+     TeskaLabs' mark). Drawn by scripts/gen_art.py with the accent baked in. */
+  --art: url("../img/art-aramira.svg?v=20261219233649");
+  --art-flow: url("../img/art-aramira-flow.svg?v=20261219233649");
+}

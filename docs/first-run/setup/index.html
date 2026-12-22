@@ -1,0 +1,1897 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="The one-time setup wizard, first sign-in, connecting AI models and creating users.">
+      
+      
+      
+        <link rel="canonical" href="../../first-run/setup/">
+      
+      
+        <link rel="prev" href="../../install/azure/">
+      
+      
+        <link rel="next" href="../ai-admin/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.6">
+    
+    <title>Set up ARAMIRA.ai - ARAMIRA.ai documentation</title>
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.484c7ddc.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/aramira.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ARAMIRA.ai">
+  <meta property="og:title" content="Set up ARAMIRA.ai - ARAMIRA.ai documentation">
+  <meta property="og:description" content="The one-time setup wizard, first sign-in, connecting AI models and creating users.">
+  <meta property="og:url" content="../../first-run/setup/">
+  <meta property="og:locale" content="en">
+  <meta property="og:image" content="../../../web/static/img/og-aramira.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="ARAMIRA.ai">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="stylesheet" href="../../../tokens.css">
+<link rel="stylesheet" href="../../../docs-overlay.css">
+<link rel="stylesheet" href="../../../kit-chrome.css">
+<script src="../../../kit-runtime.js" defer></script>
+</head>
+  
+  
+    
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="teal" data-md-color-accent="teal">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#set-up-aramiraai" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../../../web/en/index.html" title="ARAMIRA.ai documentation" class="md-header__button md-logo" aria-label="ARAMIRA.ai documentation" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            ARAMIRA.ai documentation
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Set up ARAMIRA.ai
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+    
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../../../web/en/index.html" title="ARAMIRA.ai documentation" class="md-nav__button md-logo" aria-label="ARAMIRA.ai documentation" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    ARAMIRA.ai documentation
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Install
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Install
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../install/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Overview and requirements
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../install/download/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Download the image
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../install/virtualbox/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    VirtualBox
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../install/proxmox/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Proxmox VE
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../install/qemu-kvm/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    QEMU/KVM
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../install/azure/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Microsoft Azure
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    First run
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    First run
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Set up ARAMIRA.ai
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Set up ARAMIRA.ai
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#before-you-start" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Before you start
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#phase-1-run-the-setup-wizard" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Phase 1 - Run the setup wizard
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Phase 1 - Run the setup wizard">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#accept-the-self-signed-certificate" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Accept the self-signed certificate
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#sign-in-as-admin" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Sign in as admin
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#phase-2-complete-the-get-started-checklist" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Phase 2 - Complete the Get started checklist
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Phase 2 - Complete the Get started checklist">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#create-a-user" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Create a user
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#roles-and-tenants" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Roles and tenants
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#set-up-the-agent-personality" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Set up the agent personality
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#phase-3-hand-over-to-users" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Phase 3 - Hand over to users
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#why-a-private-window" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Why a private window
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#check-from-the-command-line" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Check from the command line
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ai-admin/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Make a user an administrator
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../first-steps/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    First steps
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../infrastructure/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Describe your infrastructure
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../network-and-names/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Network address and names
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Use ARAMIRA.ai
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Use ARAMIRA.ai
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../guide/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Overview
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../guide/conversations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Conversations
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../guide/sandboxes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sandboxes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../guide/shares/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Shares
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../guide/schedules/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Schedules
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../guide/memory/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Memory and facts
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../guide/library/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Library
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Use cases
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Use cases
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../use-cases/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    What you can ask ARAMIRA.ai
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../use-cases/unifi-ip-address-conflict/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Investigate a UniFi IP address conflict
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reference
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Reference
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/network/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Network requirements
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/troubleshooting/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Troubleshooting
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#before-you-start" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Before you start
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#phase-1-run-the-setup-wizard" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Phase 1 - Run the setup wizard
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Phase 1 - Run the setup wizard">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#accept-the-self-signed-certificate" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Accept the self-signed certificate
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#sign-in-as-admin" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Sign in as admin
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#phase-2-complete-the-get-started-checklist" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Phase 2 - Complete the Get started checklist
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Phase 2 - Complete the Get started checklist">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#create-a-user" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Create a user
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#roles-and-tenants" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Roles and tenants
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#set-up-the-agent-personality" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Set up the agent personality
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#phase-3-hand-over-to-users" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Phase 3 - Hand over to users
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#why-a-private-window" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Why a private window
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#check-from-the-command-line" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Check from the command line
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="set-up-aramiraai">Set up ARAMIRA.ai<a class="headerlink" href="#set-up-aramiraai" title="Permanent link">&para;</a></h1>
+<p>The address shown on the VM's console is used by two kinds of people, at two
+different times: first the administrator, once, to set ARAMIRA.ai up, and then
+every user, every day. Keep these apart. Do not share the address until setup
+is finished.</p>
+<table>
+<thead>
+<tr>
+<th>Phase</th>
+<th>Who</th>
+<th>Address</th>
+<th>What happens</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Administrator</td>
+<td><code>http://&lt;address&gt;/</code></td>
+<td>One-time setup wizard</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Administrator</td>
+<td><code>https://&lt;access URL&gt;/</code></td>
+<td>Connect AI models, create users, set up the agent</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Users</td>
+<td><code>https://&lt;access URL&gt;/</code></td>
+<td>Day-to-day use with their own accounts</td>
+</tr>
+</tbody>
+</table>
+<p>After phase 1, <code>http://&lt;address&gt;/</code> only redirects to <code>https://&lt;access URL&gt;/</code>.</p>
+<h2 id="before-you-start">Before you start<a class="headerlink" href="#before-you-start" title="Permanent link">&para;</a></h2>
+<ul>
+<li>The VM is running and you have its address. See the guide for your
+  platform: <a href="../../install/virtualbox/">VirtualBox</a>,
+  <a href="../../install/proxmox/">Proxmox VE</a>, <a href="../../install/qemu-kvm/">QEMU/KVM</a> or
+  <a href="../../install/azure/">Microsoft Azure</a>.</li>
+<li>The address is stable, or will be made stable before users get it. ARAMIRA.ai
+  records the address you set up with as its access URL. See
+  <a href="../network-and-names/">Network address and names</a>.</li>
+<li>You have the API key for the AI inference service, from the secure link in
+  your ARAMIRA.ai welcome email.</li>
+</ul>
+<p>Use a private (incognito) browser window for the wizard. See
+<a href="#why-a-private-window">Why a private window</a> below.</p>
+<h2 id="phase-1-run-the-setup-wizard">Phase 1 - Run the setup wizard<a class="headerlink" href="#phase-1-run-the-setup-wizard" title="Permanent link">&para;</a></h2>
+<p>Open <code>http://&lt;address&gt;/</code>. Note <strong>http</strong>, not https: the wizard is served over
+plain HTTP because the VM has no usable certificate yet.</p>
+<p>If you see an error or a blank page, ARAMIRA.ai is probably still starting. The
+first boot takes several minutes. Wait and reload.</p>
+<p>The wizard opens with the <strong>Initial setup</strong> screen:</p>
+<p><img alt="The Initial setup screen of the setup wizard" src="../images/initial-setup.png" /></p>
+<p>Fill it in:</p>
+<ol>
+<li><strong>Administrator password</strong> and <strong>Confirm password.</strong> This is the password of
+   <strong><code>admin</code></strong>, ARAMIRA.ai's administrator account, which you use to sign in from
+   now on. It must be at least 8 characters long. The bar under the field shows
+   how strong it is.</li>
+<li><strong>Access URL.</strong> The address at which everyone will open ARAMIRA.ai. It is
+   prefilled with the VM's current IP address.</li>
+<li>Enter a hostname or IP address that your users' browsers can resolve and
+     reach. If ARAMIRA.ai has a DNS name, enter the full name, including the
+     domain (for example <code>aramira.example.com</code>, not just <code>aramira</code>).</li>
+<li>Do not type <code>https://</code>, it is added automatically. Do not add a path
+     (such as <code>/aramira</code>).</li>
+<li>The line under the field shows the resulting address, for example
+     <strong>Will be accessed at <code>https://10.17.175.249</code></strong>.</li>
+</ol>
+<p>ARAMIRA.ai uses this address for its links, redirects and certificate. If you
+   plan to give ARAMIRA.ai a DNS name or a fixed address, set that up first (see
+   <a href="../network-and-names/">Network address and names</a>) and enter it here.
+3. Click <strong>Apply</strong>.</p>
+<blockquote>
+<p><strong>Note:</strong> <code>admin</code> is not the same account as <code>tladmin</code>, the operating system
+account you use on the VM console. Their passwords are set separately and are
+not linked. See <a href="../network-and-names/#console-access">Console access</a>.</p>
+</blockquote>
+<p>After you click <strong>Apply</strong>, the wizard shows <strong>Setup complete</strong>:</p>
+<p><img alt="The Setup complete screen of the setup wizard" src="../images/setup-complete.png" /></p>
+<p>The wizard takes you to <code>https://&lt;access URL&gt;</code> automatically after about 30
+seconds, or click <strong>Continue</strong> to go there right away. If nothing happens, wait
+a moment and click <strong>Continue</strong> again: the web server is restarting with its new
+configuration.</p>
+<h3 id="accept-the-self-signed-certificate">Accept the self-signed certificate<a class="headerlink" href="#accept-the-self-signed-certificate" title="Permanent link">&para;</a></h3>
+<p>Out of the box, ARAMIRA.ai uses a self-signed certificate, so your browser warns
+that the connection is not private or not secure. This is expected. The
+connection is still encrypted; the browser only cannot confirm who issued the
+certificate. Confirm that the address is your ARAMIRA.ai access URL, then allow
+the connection.</p>
+<p>In Chrome the warning looks like this, with the error code
+<code>NET::ERR_CERT_AUTHORITY_INVALID</code>:</p>
+<p><img alt="Chrome's &quot;Your connection is not private&quot; warning for ARAMIRA.ai's self-signed certificate" src="../images/certificate-warning-chrome.png" /></p>
+<p>Click <strong>Advanced</strong>, then the <strong>Proceed to …</strong> link. Other browsers work
+similarly:</p>
+<table>
+<thead>
+<tr>
+<th>Browser</th>
+<th>Warning</th>
+<th>What to click</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Chrome, Edge</td>
+<td>"Your connection is not private"</td>
+<td><strong>Advanced</strong>, then <strong>Proceed to &lt;address&gt; (unsafe)</strong> / <strong>Continue to &lt;address&gt; (unsafe)</strong></td>
+</tr>
+<tr>
+<td>Firefox</td>
+<td>"Warning: Potential Security Risk Ahead"</td>
+<td><strong>Advanced…</strong>, then <strong>Accept the Risk and Continue</strong></td>
+</tr>
+<tr>
+<td>Safari</td>
+<td>"This Connection Is Not Private"</td>
+<td><strong>Show Details</strong>, then <strong>visit this website</strong>, then <strong>Visit Website</strong> (macOS may ask for your password)</td>
+</tr>
+</tbody>
+</table>
+<p>Your users will see the same warning until a trusted certificate is installed.
+See <a href="../network-and-names/#certificates">Certificates</a>.</p>
+<h3 id="sign-in-as-admin">Sign in as admin<a class="headerlink" href="#sign-in-as-admin" title="Permanent link">&para;</a></h3>
+<p>ARAMIRA.ai then shows its <strong>Login</strong> screen:</p>
+<p><img alt="ARAMIRA.ai's Login screen" src="../images/login.png" /></p>
+<ol>
+<li>In <strong>Username, email or phone</strong>, enter <code>admin</code>.</li>
+<li>Click <strong>Enter</strong>.</li>
+<li>The screen now asks for the <strong>Password</strong>. Enter the password you set in
+   the wizard and click <strong>Enter</strong>.</li>
+</ol>
+<p><img alt="ARAMIRA.ai's Login screen asking for the password" src="../images/login-password.png" /></p>
+<p>If you typed the wrong user name, click <strong>Start again</strong>.</p>
+<p>Everything the wizard sets, such as the access URL and the certificate, is
+stored in ARAMIRA.ai's <strong>Library</strong>, in the <code>/Site/</code> folder, and can be changed there
+later.</p>
+<p>The wizard runs only once. From now on <code>http://&lt;address&gt;/</code> redirects to
+<code>https://&lt;access URL&gt;/</code>.</p>
+<h2 id="phase-2-complete-the-get-started-checklist">Phase 2 - Complete the Get started checklist<a class="headerlink" href="#phase-2-complete-the-get-started-checklist" title="Permanent link">&para;</a></h2>
+<p>After signing in you are in <strong>Mission Control</strong>, ARAMIRA.ai's main screen. <code>admin</code>
+has the <code>*/superuser</code> role, with no limits. Do not use it for everyday work:
+create a personal account with the <code>default/ai-admin</code> role for yourself, and
+keep <code>admin</code> for emergencies.</p>
+<p>If you are not already signed in, open <code>https://&lt;access URL&gt;/</code> and sign in as
+<code>admin</code>. If the browser warns about the certificate again,
+<a href="#accept-the-self-signed-certificate">accept it</a> as before.</p>
+<p>The <strong>Get started</strong> panel lists three tasks. Do them in order: the second and
+third become available once the first is done.</p>
+<p><img alt="Mission Control with the Get started checklist" src="../images/mission-control-get-started.png" /></p>
+<ol>
+<li><strong>Connect AI models.</strong> Click the row. In the <strong>Connect AI models</strong> dialog,
+   paste the API key from the secure link in your welcome email into <strong>API
+   key</strong>, and click <strong>Save and continue</strong>. Until you do, ARAMIRA.ai has no AI
+   model to work with.</li>
+</ol>
+<p><img alt="The Connect AI models dialog" src="../images/connect-ai-models.png" /></p>
+<p>If you do not have a key, email
+   <a href="mailto:support@aramira.ai">support@aramira.ai</a> and we will help you get
+   one.
+2. <strong>Create user(s).</strong> Add the people who will sign in to ARAMIRA.ai. Until you do,
+   nobody but <code>admin</code> can sign in. See <a href="#create-a-user">Create a user</a> below.
+3. <strong>Set up the agent personality.</strong> A short conversation in which you tell
+   the agent who you are and how it should behave. See
+   <a href="#set-up-the-agent-personality">Set up the agent personality</a> below.</p>
+<p>The counter in the panel's corner (for example <strong>0 of 3 complete</strong>) shows your
+progress.</p>
+<h3 id="create-a-user">Create a user<a class="headerlink" href="#create-a-user" title="Permanent link">&para;</a></h3>
+<p>Create one account for each person, including one for yourself, so that you
+do not need <code>admin</code> for everyday work.</p>
+<ol>
+<li>Click <strong>Create user(s)</strong> in the Get started panel, or go to <strong>Auth &amp; Roles &gt;
+   Credentials</strong> and create new credentials.</li>
+<li>Fill in <strong>Create new credentials</strong>:</li>
+<li><strong>Username</strong> (required): only lower-case letters, numbers, dash and
+     underscore, for example <code>jdoe</code>.</li>
+<li><strong>Email</strong> and <strong>Phone</strong> (optional). The user can sign in with any of
+     the three.</li>
+<li>Click <strong>Create credentials</strong>.</li>
+</ol>
+<p><img alt="The Create new credentials form" src="../images/create-credentials.png" /></p>
+<p>ARAMIRA.ai confirms with <strong>User created successfully</strong> and shows a password reset
+link for the new user:</p>
+<p><img alt="User created successfully, with the password reset link" src="../images/user-created.png" /></p>
+<ol>
+<li>Click <strong>Copy</strong> and send the link to the user yourself, for example by email
+   or chat. Out of the box ARAMIRA.ai cannot send email, because no outgoing mail
+   server (SMTP) is configured. The user opens the link, chooses their own
+   password, and can then sign in at the access URL.</li>
+<li>Click <strong>Continue</strong>.</li>
+</ol>
+<p>The link lets whoever has it set the user's password, so send it only to that
+user.</p>
+<ol>
+<li><strong>Give the user a role</strong>, so they can use ARAMIRA.ai. For most people that is
+   <code>default/ai-user</code>. Roles are assigned in the <strong>Auth &amp; Roles</strong> section of the
+   menu, which only administrators see. See <a href="#roles-and-tenants">Roles and tenants</a>
+   and, for the click path, <a href="../ai-admin/#assign-the-ai-admin-role">Make a user an ARAMIRA.ai administrator</a>.</li>
+</ol>
+<h3 id="roles-and-tenants">Roles and tenants<a class="headerlink" href="#roles-and-tenants" title="Permanent link">&para;</a></h3>
+<p>A <strong>tenant</strong> is a separate space in ARAMIRA.ai. Two tenants exist from the start:</p>
+<table>
+<thead>
+<tr>
+<th>Tenant</th>
+<th>Use</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>default</code></td>
+<td>The shared space where your team works. Use this one.</td>
+</tr>
+<tr>
+<td><code>system</code></td>
+<td>Internal tenant for management and administration. Do not use it for everyday work.</td>
+</tr>
+</tbody>
+</table>
+<p>A <strong>role</strong> decides what a user can do. A role is written as <code>tenant/role</code>;
+<code>*/</code> means the role applies in every tenant.</p>
+<table>
+<thead>
+<tr>
+<th>Role</th>
+<th>Who it is for</th>
+<th>What it allows</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>*/superuser</code></td>
+<td>The built-in <code>admin</code> account</td>
+<td>Everything, with no limits. Not recommended for everyday work.</td>
+</tr>
+<tr>
+<td><code>*/ai-admin</code></td>
+<td>ARAMIRA.ai administrators</td>
+<td>Configure the AI models, invite and manage users, and use ARAMIRA.ai</td>
+</tr>
+<tr>
+<td><code>*/ai-user</code></td>
+<td>Everyone else</td>
+<td>Work with the AI agent in day-to-day use</td>
+</tr>
+</tbody>
+</table>
+<p>Assign roles for the <code>default</code> tenant: <code>default/ai-user</code> for a regular user,
+<code>default/ai-admin</code> for someone who also administers ARAMIRA.ai.</p>
+<p>The <strong>Data storage</strong> panel on the same screen shows how full ARAMIRA.ai's disks are.
+Watch it, and add disk capacity before it runs low (see the
+<a href="../../install/#virtual-machine">requirements</a>).</p>
+<h3 id="set-up-the-agent-personality">Set up the agent personality<a class="headerlink" href="#set-up-the-agent-personality" title="Permanent link">&para;</a></h3>
+<p>Click <strong>Set up the agent personality</strong> in the Get started panel. ARAMIRA.ai opens a
+conversation with the AI agent, which explains the process and then interviews
+you:</p>
+<p><img alt="The agent personality conversation" src="../images/agent-personality.png" /></p>
+<p>The conversation takes 5 to 8 short rounds of one to three questions each:</p>
+<table>
+<thead>
+<tr>
+<th>Phase</th>
+<th>What the agent asks about</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1. Hello</td>
+<td>Your preferred language</td>
+</tr>
+<tr>
+<td>2. You</td>
+<td>Your name and role, what to call the agent, whether it should act as an assistant or a partner, your time zone</td>
+</tr>
+<tr>
+<td>3. Personality</td>
+<td>Communication style, whether it should push back, how much autonomy it gets</td>
+</tr>
+<tr>
+<td>4. Depth</td>
+<td>How it should handle its own mistakes, what you are working toward, hard limits</td>
+</tr>
+</tbody>
+</table>
+<p>Answer in your own words. At the end the agent shows you the draft of its
+personality file. Correct anything you like; only after you confirm does it save
+the file to your Library as <code>/AI/Soul/SOUL.md</code>. The new personality takes effect
+from the next conversation.</p>
+<p>The file holds personality only: tone, traits and how the agent behaves. Facts
+the agent should remember are kept separately. The file is always written in
+English, whatever language you use in the conversation; your preferred
+language is recorded inside it.</p>
+<p>The personality is personal: it applies only to the user who set it up. Each
+user can set up their own agent personality in the same way, and run the
+conversation again later to change it.</p>
+<p>Regular users see the <strong>Get started</strong> panel too, with just one task: <strong>Set
+up the agent personality</strong>. Tell your users to do it after their first sign-in.</p>
+<h2 id="phase-3-hand-over-to-users">Phase 3 - Hand over to users<a class="headerlink" href="#phase-3-hand-over-to-users" title="Permanent link">&para;</a></h2>
+<p>Give users the access URL, <code>https://&lt;access URL&gt;/</code>, and their password reset
+link. After they set their password and sign in, they set up their own agent
+personality from the Get started panel.</p>
+<p>Then continue with <a href="../first-steps/">First steps with ARAMIRA.ai</a>.</p>
+<h2 id="why-a-private-window">Why a private window<a class="headerlink" href="#why-a-private-window" title="Permanent link">&para;</a></h2>
+<p>Once a browser has visited <code>https://&lt;address&gt;/</code>, it may remember to use HTTPS for
+that address for a long time and silently turn every <code>http://</code> link into
+<code>https://</code>. That browser can then never reach the setup wizard. A private
+window, or a browser that has not visited the address before, avoids this.</p>
+<h2 id="check-from-the-command-line">Check from the command line<a class="headerlink" href="#check-from-the-command-line" title="Permanent link">&para;</a></h2>
+<p>From a machine on the users' network, not from the hypervisor host:</p>
+<pre><code class="language-bash">curl -sS  -o /dev/null -w &quot;http  %{http_code} -&gt; %{redirect_url}\n&quot; &quot;http://&lt;address&gt;/&quot;
+curl -skS -o /dev/null -w &quot;https %{http_code}\n&quot;                   &quot;https://&lt;address&gt;/&quot;
+</code></pre>
+<p>Before setup, <code>http</code> answers <code>200</code> with the wizard. After setup, <code>http</code> answers
+with a redirect to <code>https</code>, and <code>https</code> answers <code>200</code>.</p>
+<p>If this works on the hypervisor host but not from another machine, the VM is on
+a network that only the host can reach. Move it to a bridged network.</p>
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      &copy; ARAMIRA.ai OÜ
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.sections", "navigation.top", "content.code.copy", "search.highlight"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.79ae519e.min.js"></script>
+      
+    
+  <a class="kit-chip" href="../../../index.html">Kit home</a>
+</body>
+</html>

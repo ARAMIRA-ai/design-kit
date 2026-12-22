@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mission Control | Product UI kit</title>
+  <link rel="stylesheet" href="../fonts.css">
+  <link rel="stylesheet" href="../tokens.css">
+  <link rel="stylesheet" href="webui.css">
+  <link rel="stylesheet" href="../kit-chrome.css">
+  <script src="../kit-runtime.js" defer></script>
+</head>
+<body>
+  <div class="app">
+    <header class="app-header">
+      <a class="app-brand" href="home.html">
+        <img src="../assets/header-logo-full.svg" alt="LogMan.io">
+        <span>Mission Control</span>
+      </a>
+      <nav>
+        <span>Help</span>
+        <button class="theme-toggle" type="button" data-theme-toggle>Theme</button>
+        <span>default</span>
+        <span>ateska</span>
+      </nav>
+    </header>
+    <aside class="app-sidebar">
+      <a class="active" href="home.html">AI</a>
+      <a href="conversations.html">Conversations</a>
+      <a href="conversation.html">Open conversation</a>
+    </aside>
+    <main class="app-main">
+      <section class="hero">
+        <h1>LogMan.io Microlink</h1>
+        <p>AI-powered agentic platform.<br>Deploy autonomous intelligent agents to get work done at machine speed.</p>
+      </section>
+      <section class="card setup">
+        <div class="setup-head">
+          <h2>Get started</h2>
+          <span>0 of 3 complete</span>
+        </div>
+        <div class="setup-item"><div>!</div><div><h3>Connect AI models</h3><p>Could not check models.</p></div></div>
+        <div class="setup-item"><div>!</div><div><h3>Create user(s)</h3><p>Could not check credentials.</p></div></div>
+        <div class="setup-item"><div>!</div><div><h3>Set up the agent personality</h3><p>Could not check Soul.</p></div></div>
+      </section>
+      <section class="action-grid">
+        <a class="card action-card" href="conversation.html"><h3>New Conversation</h3><p>Start a fresh conversation with an AI agent.</p></a>
+        <a class="card action-card" href="conversations.html"><h3>Conversations</h3><p>Browse and continue your existing conversations.</p></a>
+      </section>
+    </main>
+  </div>
+  <a class="kit-chip" href="../index.html">Kit home</a>
+  <script>
+    document.querySelector("[data-theme-toggle]").addEventListener("click", function () {
+      const root = document.documentElement;
+      root.dataset.theme = root.dataset.theme === "dark" ? "light" : "dark";
+    });
+  </script>
+</body>
+</html>

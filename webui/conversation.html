@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Conversation | Product UI kit</title>
+  <link rel="stylesheet" href="../fonts.css">
+  <link rel="stylesheet" href="../tokens.css">
+  <link rel="stylesheet" href="webui.css">
+  <link rel="stylesheet" href="../kit-chrome.css">
+  <script src="../kit-runtime.js" defer></script>
+</head>
+<body>
+  <div class="app">
+    <header class="app-header">
+      <a class="app-brand" href="home.html">
+        <img src="../assets/header-logo-full.svg" alt="LogMan.io">
+        <span>AI Agents</span>
+      </a>
+      <nav>
+        <span>Help</span>
+        <button class="theme-toggle" type="button" data-theme-toggle>Theme</button>
+        <span>default</span>
+        <span>ateska</span>
+      </nav>
+    </header>
+    <aside class="app-sidebar">
+      <a class="active" href="conversation.html">AI</a>
+      <a href="conversations.html">Conversations</a>
+    </aside>
+    <main class="app-main">
+      <section class="card chat">
+        <div class="chat-head">
+          <strong>Ran 50 harness test tool calls</strong>
+        </div>
+        <div class="chat-body">
+          <div class="bubble-user">Generate a 50 tool calls, some OK, some failing - I'm testing the harness.</div>
+          <p class="msg">I will run a scripted series of 50 tool calls: deliberately invalid paths, failing commands and bad identifiers mixed with valid ones, so the harness sees both success and error paths.</p>
+          <div class="series">
+            <span>28 reasoning, 40 tool calls</span>
+            <span class="led" aria-hidden="true">
+              <i></i><i class="err"></i><i class="err"></i><i></i><i></i><i class="err"></i><i></i><i class="err"></i><i></i><i></i><i class="err"></i><i></i>
+            </span>
+          </div>
+          <p class="muted">Calling tool shell_exec (0 sec.) ⚠</p>
+        </div>
+        <div class="chat-foot">
+          <div class="composer">
+            <input type="text" placeholder="Type your message here or use the arrow keys to navigate the history ...">
+            <button class="btn" type="button">Send</button>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+  <a class="kit-chip" href="../index.html">Kit home</a>
+  <script>
+    document.querySelector("[data-theme-toggle]").addEventListener("click", function () {
+      const root = document.documentElement;
+      root.dataset.theme = root.dataset.theme === "dark" ? "light" : "dark";
+    });
+  </script>
+</body>
+</html>

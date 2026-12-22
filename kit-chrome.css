@@ -1,0 +1,18 @@
+.kit-chip {
+  position: fixed;
+  right: 12px;
+  bottom: 12px;
+  z-index: 80;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 12px;
+  border: 1px solid var(--line-strong, #bcd6d3);
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--surface, #fff) 92%, transparent);
+  color: var(--ink-strong, #072624);
+  font: 600 12px/1 var(--font-ui, "Inter", sans-serif);
+  text-decoration: none;
+  box-shadow: 0 8px 20px -14px rgba(0, 0, 0, .45);
+}
+.kit-chip:hover { color: var(--accent-ink, #0a6a5e); }

@@ -1,0 +1,25 @@
+# ARAMIRA.ai — https://www.aramira.ai/
+# A plain-text guide to this site for language models: https://www.aramira.ai/llms.txt
+
+User-agent: *
+Allow: /
+
+# AI assistants, AI search and model crawlers are welcome too.
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: MistralAI-User
+User-agent: Meta-ExternalAgent
+User-agent: Amazonbot
+User-agent: DuckAssistBot
+User-agent: CCBot
+Allow: /
+
+Sitemap: https://www.aramira.ai/sitemap.xml
